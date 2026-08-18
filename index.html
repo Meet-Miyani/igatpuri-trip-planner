@@ -1,0 +1,1765 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="A mobile-first, evidence-backed planner for a relaxed Surat to Oriana Palms road trip, 20–22 August 2026." />
+  <meta name="theme-color" content="#f2efe5" />
+  <title>Monsoon Atlas — Surat to Oriana Palms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,720&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f2efe5;
+      --paper-2: #e9e4d7;
+      --ink: #18251f;
+      --muted: #637068;
+      --line: rgba(24, 37, 31, 0.16);
+      --line-strong: rgba(24, 37, 31, 0.28);
+      --card: rgba(255, 253, 247, 0.82);
+      --card-solid: #fffdf7;
+      --moss: #2f5d48;
+      --moss-soft: #d7e5da;
+      --rain: #426d78;
+      --rain-soft: #dbe9ec;
+      --wine: #7b3b45;
+      --wine-soft: #ead8dc;
+      --amber: #8f5010;
+      --amber-soft: #f1dfc6;
+      --danger: #9a3d2f;
+      --danger-soft: #f3d8d2;
+      --shadow: 0 18px 50px rgba(42, 54, 47, 0.12);
+      --shadow-small: 0 8px 24px rgba(42, 54, 47, 0.09);
+      --radius-xl: 30px;
+      --radius-lg: 22px;
+      --radius-md: 15px;
+      --max: 1180px;
+      --nav-height: 70px;
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --paper: #121a17;
+      --paper-2: #18221e;
+      --ink: #edf2eb;
+      --muted: #a6b1aa;
+      --line: rgba(237, 242, 235, 0.14);
+      --line-strong: rgba(237, 242, 235, 0.25);
+      --card: rgba(25, 36, 31, 0.84);
+      --card-solid: #1b2722;
+      --moss: #8fc2a6;
+      --moss-soft: #243f33;
+      --rain: #91c0ca;
+      --rain-soft: #253f45;
+      --wine: #d698a2;
+      --wine-soft: #472b31;
+      --amber: #e2b271;
+      --amber-soft: #453821;
+      --danger: #ef9c8e;
+      --danger-soft: #472923;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+      --shadow-small: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(66, 109, 120, 0.13), transparent 28rem),
+        radial-gradient(circle at 95% 14%, rgba(47, 93, 72, 0.12), transparent 25rem),
+        var(--paper);
+      color: var(--ink);
+      font-family: "Manrope", "Avenir Next", sans-serif;
+      line-height: 1.55;
+      min-height: 100vh;
+      padding-bottom: calc(var(--nav-height) + env(safe-area-inset-bottom));
+      transition: background-color .25s ease, color .25s ease;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .16;
+      z-index: -1;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+    }
+
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 3px solid var(--amber); outline-offset: 3px; }
+    .skip-link {
+      position: fixed; left: 1rem; top: -5rem; z-index: 1000;
+      padding: .75rem 1rem; background: var(--ink); color: var(--paper); border-radius: 10px;
+    }
+    .skip-link:focus { top: 1rem; }
+
+    .shell { width: min(calc(100% - 28px), var(--max)); margin-inline: auto; }
+    .section { padding: 72px 0 0; scroll-margin-top: 84px; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+    .section-head h2, .section-head h3 { margin: 0; }
+    .section-kicker { margin: 0 0 6px; text-transform: uppercase; letter-spacing: .16em; font-size: .73rem; font-weight: 800; color: var(--moss); }
+    h1, h2, h3 { font-family: "Fraunces", Georgia, serif; letter-spacing: -.025em; }
+    h1 { font-size: clamp(2.8rem, 8vw, 6.3rem); line-height: .94; margin: 16px 0 18px; max-width: 880px; }
+    h2 { font-size: clamp(2rem, 4.5vw, 3.6rem); line-height: 1.04; }
+    h3 { font-size: 1.35rem; line-height: 1.2; }
+    p { margin: 0; }
+    .subtle { color: var(--muted); }
+
+    .hero { position: relative; min-height: 92vh; overflow: hidden; border-bottom: 1px solid var(--line); }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -8vw -24vw 38vw;
+      height: 56vw;
+      min-height: 460px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      box-shadow: 0 0 0 44px rgba(47, 93, 72, .04), 0 0 0 92px rgba(47, 93, 72, .03), 0 0 0 144px rgba(66, 109, 120, .025);
+      pointer-events: none;
+    }
+    .topbar { display: flex; align-items: center; justify-content: space-between; min-height: 78px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; }
+    .brand-mark { width: 34px; height: 34px; border: 1px solid var(--line-strong); border-radius: 50%; display: grid; place-items: center; background: var(--card); }
+    .icon { width: 18px; height: 18px; display: inline-block; vertical-align: -3px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-lg { width: 22px; height: 22px; }
+    .theme-sun[hidden], .theme-moon[hidden] { display: none; }
+    .top-actions { display: flex; gap: 8px; align-items: center; }
+    .icon-button {
+      border: 1px solid var(--line); background: var(--card); width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; cursor: pointer;
+      backdrop-filter: blur(10px); transition: transform .2s ease, border-color .2s ease, background .2s ease;
+    }
+    .icon-button:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .hero-content { padding: 48px 0 64px; position: relative; z-index: 1; }
+    .route-kicker { display: inline-flex; gap: 10px; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: 8px 13px; background: var(--card); font-weight: 700; font-size: .82rem; box-shadow: var(--shadow-small); }
+    .hero-lede { max-width: 720px; color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); }
+    .hero-decision { margin-top: 22px; display: inline-flex; gap: 10px; align-items: flex-start; background: var(--moss-soft); color: var(--ink); padding: 12px 15px; border-radius: 14px; font-weight: 700; max-width: 760px; }
+    .mobile-quick { display: none; }
+    .quick-stat { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 10px 12px; box-shadow: var(--shadow-small); }
+    .quick-stat strong { display: block; font-family: "Fraunces", Georgia, serif; font-size: 1.18rem; line-height: 1.05; }
+    .quick-stat span { display: block; color: var(--muted); font-size: .72rem; margin-top: 3px; font-weight: 700; }
+    .mode-wrap { margin-top: 34px; display: grid; gap: 10px; max-width: 760px; }
+    .mode-label { font-size: .76rem; text-transform: uppercase; letter-spacing: .14em; font-weight: 800; color: var(--muted); }
+    .segmented { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.22); backdrop-filter: blur(10px); }
+    .segmented button { border: 0; background: transparent; border-radius: 13px; padding: 11px 10px; cursor: pointer; font-weight: 800; color: var(--muted); transition: background .2s ease, color .2s ease, transform .2s ease; }
+    .segmented button[aria-pressed="true"] { background: var(--card-solid); color: var(--ink); box-shadow: var(--shadow-small); }
+    .segmented button:hover { color: var(--ink); }
+
+    .metric-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 28px; max-width: 960px; }
+    .metric { min-height: 112px; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card); padding: 18px; box-shadow: var(--shadow-small); backdrop-filter: blur(14px); }
+    .metric .value { font-family: "Fraunces", Georgia, serif; font-size: 1.85rem; font-weight: 720; line-height: 1; display: block; }
+    .metric .label { display: block; color: var(--muted); font-size: .8rem; margin-top: 8px; }
+    .metric .note { display: block; color: var(--muted); font-size: .72rem; margin-top: 5px; }
+
+    .day-glance { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 20px; }
+    .glance-card { border: 1px solid var(--line); border-radius: var(--radius-lg); padding: 18px; background: var(--card); position: relative; overflow: hidden; min-height: 185px; box-shadow: var(--shadow-small); }
+    .glance-card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--day-color, var(--moss)); }
+    .glance-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 24px; }
+    .glance-day { font-weight: 800; }
+    .glance-date { color: var(--muted); font-size: .76rem; }
+    .glance-title { font-family: "Fraunces", Georgia, serif; font-size: 1.28rem; font-weight: 700; line-height: 1.15; }
+    .glance-foot { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 7px; }
+
+    .chip { display: inline-flex; align-items: center; gap: 5px; border-radius: 999px; padding: 6px 9px; font-size: .72rem; line-height: 1; font-weight: 800; border: 1px solid var(--line); background: var(--card-solid); white-space: nowrap; }
+    .chip.moss { color: var(--moss); background: var(--moss-soft); border-color: transparent; }
+    .chip.rain { color: var(--rain); background: var(--rain-soft); border-color: transparent; }
+    .chip.wine { color: var(--wine); background: var(--wine-soft); border-color: transparent; }
+    .chip.amber { color: var(--amber); background: var(--amber-soft); border-color: transparent; }
+    .chip.danger { color: var(--danger); background: var(--danger-soft); border-color: transparent; }
+
+    .weather-ribbon { margin-top: 18px; padding: 15px 16px; border: 1px solid rgba(66, 109, 120, .28); border-radius: 16px; background: var(--rain-soft); display: flex; gap: 12px; align-items: flex-start; max-width: 960px; }
+    .weather-ribbon strong { display: block; }
+    .weather-ribbon p { color: var(--muted); font-size: .86rem; margin-top: 2px; }
+
+    .planner-layout { display: grid; grid-template-columns: minmax(310px, .78fr) minmax(0, 1.62fr); grid-template-areas: "clock timeline" "options timeline"; gap: 22px; align-items: start; }
+    .timeline-column { grid-area: timeline; min-width: 0; }
+    .clock-panel { grid-area: clock; padding: 20px; }
+    .options-panel { grid-area: options; padding: 20px; }
+    .clock-panel h3, .options-panel h3 { margin: 0 0 5px; }
+    .panel { border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-xl); box-shadow: var(--shadow); overflow: hidden; }
+    .day-tabs { position: sticky; top: 10px; z-index: 20; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 18px; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(18px); margin-bottom: 14px; }
+    .day-tabs button { border: 0; background: transparent; min-height: 44px; padding: 11px 8px; border-radius: 13px; cursor: pointer; font-weight: 800; color: var(--muted); }
+    .day-tabs button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
+    .day-summary { padding: 24px 24px 18px; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: end; }
+    .day-summary h3 { font-size: 1.85rem; margin: 2px 0 5px; }
+    .summary-stats { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+    .timeline { padding: 10px 20px 24px; }
+    .timeline-event { display: grid; grid-template-columns: 70px 25px 1fr; gap: 12px; position: relative; padding: 15px 0; }
+    .timeline-event:not(:last-child)::after { content: ""; position: absolute; left: 82px; top: 43px; bottom: -17px; border-left: 1px dashed var(--line-strong); }
+    .event-time { font-size: .78rem; font-weight: 800; line-height: 1.2; padding-top: 3px; }
+    .event-time span { display: block; color: var(--muted); font-size: .72rem; margin-top: 4px; font-weight: 600; }
+    .event-dot { width: 17px; height: 17px; border-radius: 50%; margin-top: 1px; border: 4px solid var(--card-solid); box-shadow: 0 0 0 1px var(--line-strong); background: var(--event-color, var(--moss)); z-index: 1; }
+    .event-card { border: 1px solid var(--line); border-radius: 17px; padding: 14px; background: var(--card-solid); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .event-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-small); border-color: var(--line-strong); }
+    .event-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .event-title { font-weight: 800; font-size: .95rem; }
+    .event-why { color: var(--muted); font-size: .82rem; margin-top: 6px; }
+    .event-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+    .event-details { margin-top: 11px; padding-top: 11px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; display: grid; gap: 7px; }
+    .event-actions { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 10px; }
+    .text-button, .link-button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 7px 10px; font-size: .72rem; font-weight: 800; text-decoration: none; cursor: pointer; }
+    .text-button:hover, .link-button:hover { border-color: var(--line-strong); background: var(--paper-2); }
+
+    .control-list { display: grid; gap: 10px; margin-top: 16px; }
+    .toggle-row { display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center; padding: 14px; border: 1px solid var(--line); border-radius: 15px; background: var(--card-solid); }
+    .toggle-row strong { font-size: .85rem; display: block; }
+    .toggle-row p { font-size: .72rem; color: var(--muted); margin-top: 3px; }
+    .switch { position: relative; width: 46px; height: 27px; }
+    .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+    .switch-track { position: absolute; inset: 0; background: var(--line-strong); border-radius: 999px; transition: .2s ease; cursor: pointer; }
+    .switch-track::after { content: ""; position: absolute; width: 21px; height: 21px; top: 3px; left: 3px; border-radius: 50%; background: var(--card-solid); box-shadow: 0 2px 8px rgba(0,0,0,.2); transition: transform .2s ease; }
+    .switch input:checked + .switch-track { background: var(--moss); }
+    .switch input:checked + .switch-track::after { transform: translateX(19px); }
+    .switch input:focus-visible + .switch-track { outline: 3px solid var(--amber); outline-offset: 3px; }
+    .switch input:disabled + .switch-track { opacity: .35; cursor: not-allowed; }
+    .logic-note { margin-top: 14px; padding: 13px; border-radius: 14px; background: var(--amber-soft); color: var(--ink); font-size: .75rem; }
+
+    .time-lab { margin-top: 16px; border: 1px solid var(--line); border-radius: 18px; padding: 15px; background: color-mix(in srgb, var(--rain-soft) 52%, var(--card-solid)); }
+    .time-lab-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .time-lab-head strong { display: flex; align-items: center; gap: 8px; font-size: .9rem; }
+    .time-lab-head p { color: var(--muted); font-size: .71rem; margin-top: 3px; }
+    .reset-button { min-height: 44px; border: 1px solid var(--line); background: var(--card-solid); color: var(--ink); border-radius: 999px; padding: 8px 11px; cursor: pointer; font: inherit; font-size: .68rem; font-weight: 800; white-space: nowrap; }
+    .time-grid { display: grid; gap: 8px; margin-top: 13px; }
+    .time-field { display: grid; grid-template-columns: minmax(0,1fr) 124px; gap: 12px; align-items: center; padding: 10px 11px; border-radius: 13px; border: 1px solid var(--line); background: var(--card-solid); }
+    .time-field span { min-width: 0; }
+    .time-field b { display: block; font-size: .78rem; }
+    .time-field small { display: block; color: var(--muted); font-size: .67rem; margin-top: 2px; }
+    .time-field input, .time-select { width: 100%; min-height: 44px; border: 1px solid var(--line-strong); border-radius: 11px; background: var(--paper); color: var(--ink); padding: 8px 10px; font: inherit; font-size: 16px; font-weight: 800; }
+    .time-field input:focus-visible, .time-select:focus-visible, .reset-button:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+    .time-select-wrap { margin-top: 8px; padding: 11px; border: 1px solid var(--line); background: var(--card-solid); border-radius: 13px; }
+    .time-select-wrap label { display: block; font-size: .73rem; font-weight: 800; margin-bottom: 7px; }
+    .time-select-wrap p { color: var(--muted); font-size: .67rem; margin-top: 6px; }
+    .clock-status { margin-top: 10px; border-left: 3px solid var(--moss); padding: 9px 10px; border-radius: 0 10px 10px 0; background: var(--moss-soft); font-size: .71rem; line-height: 1.45; }
+    .clock-status strong { display: block; margin-bottom: 2px; }
+    .clock-status.warn { border-left-color: var(--amber); background: var(--amber-soft); }
+    .clock-status.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+    .plan-reset-actions { display: grid; grid-template-columns: 1fr; gap: 7px; margin-top: 10px; }
+    .plan-reset-actions .reset-button { min-height: 44px; width: 100%; }
+    .reset-button.primary { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+    .reset-hint { color: var(--muted); font-size: .65rem; line-height: 1.4; }
+
+    .duration-control { margin-top: 12px; border: 1px solid color-mix(in srgb, var(--moss) 28%, var(--line)); border-radius: 14px; background: color-mix(in srgb, var(--moss-soft) 44%, var(--card-solid)); padding: 11px; display: grid; gap: 9px; }
+    .duration-control-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .duration-control-head > div:first-child { min-width: 0; }
+    .duration-label { display: block; color: var(--muted); font-size: .64rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+    .duration-value { display: block; font-size: .84rem; margin-top: 1px; }
+    .duration-stepper { display: inline-grid; grid-template-columns: 38px minmax(58px, auto) 38px; align-items: center; border: 1px solid var(--line); border-radius: 999px; background: var(--card-solid); overflow: hidden; flex: 0 0 auto; }
+    .duration-stepper button { width: 38px; min-height: 38px; border: 0; background: transparent; color: var(--ink); cursor: pointer; font-weight: 800; font-size: 1rem; }
+    .duration-stepper button:hover:not(:disabled) { background: var(--paper-2); }
+    .duration-stepper button:disabled { opacity: .3; cursor: not-allowed; }
+    .duration-stepper span { padding: 0 6px; text-align: center; font-size: .66rem; font-weight: 800; color: var(--muted); white-space: nowrap; }
+    .duration-best { color: var(--muted); font-size: .69rem; line-height: 1.45; }
+    .duration-best b { color: var(--ink); }
+    .duration-reset { justify-self: start; border: 0; padding: 0; background: transparent; color: var(--moss); cursor: pointer; font-size: .67rem; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+    .duration-reset[hidden] { display: none; }
+    .schedule-warning { margin-top: 10px; border-left: 3px solid var(--amber); border-radius: 0 10px 10px 0; background: var(--amber-soft); padding: 9px 10px; font-size: .71rem; line-height: 1.45; }
+    .schedule-warning.danger { border-left-color: var(--danger); background: var(--danger-soft); }
+    .custom-plan-chip { color: var(--amber); background: var(--amber-soft); border-color: transparent; }
+
+    .map-panel { position: relative; min-height: 630px; }
+    .map-head { padding: 22px; display: flex; gap: 18px; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid var(--line); }
+    .map-head h3 { margin: 0 0 4px; }
+    .map-switch { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
+    .map-switch button { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 7px 10px; cursor: pointer; font-size: .72rem; font-weight: 800; color: var(--muted); }
+    .map-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .map-stage { padding: 12px; position: relative; }
+    #routeMap { width: 100%; height: 420px; display: block; border-radius: 22px; background: linear-gradient(155deg, color-mix(in srgb, var(--rain-soft) 68%, var(--card-solid)), color-mix(in srgb, var(--moss-soft) 66%, var(--card-solid))); border: 1px solid var(--line); }
+    .map-grid { stroke: var(--line); stroke-width: 1; }
+    .map-contour { fill: none; stroke: var(--line-strong); stroke-width: 1.1; opacity: .5; }
+    .route-line { fill: none; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 8 8; opacity: .78; }
+    .route-line.day1 { stroke: var(--rain); }
+    .route-line.day2 { stroke: var(--moss); }
+    .route-line.day3 { stroke: var(--amber); }
+    .route-node { fill: var(--card-solid); stroke: var(--line-strong); stroke-width: 1.5; }
+    .map-marker { cursor: pointer; }
+    .map-marker circle.hit { fill: transparent; stroke: none; pointer-events: all; }
+    .map-marker circle.main { fill: var(--card-solid); stroke: var(--ink); stroke-width: 2; pointer-events: all; }
+    .map-marker circle.halo { fill: none; stroke: var(--moss); stroke-width: 6; opacity: .24; }
+    .map-marker text { fill: var(--ink); font-family: "Manrope", sans-serif; font-size: 12px; font-weight: 800; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+    .map-marker .label { font-size: 12px; text-anchor: start; paint-order: stroke; stroke: var(--card-solid); stroke-width: 5px; stroke-linejoin: round; opacity: 0; transition: opacity .18s ease; }
+    .map-marker:hover .label, .map-marker:focus .label, .map-marker.selected .label, .map-marker[data-point="surat"] .label { opacity: 1; }
+    .map-marker:focus-visible circle.main { stroke: var(--amber); stroke-width: 4; }
+    .map-detail { margin: 0 22px 22px; border: 1px solid var(--line); border-radius: 16px; padding: 14px; background: var(--card-solid); min-height: 105px; }
+    .map-detail-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .map-detail strong { display: block; }
+    .map-detail p { color: var(--muted); font-size: .78rem; margin-top: 4px; }
+    .map-disclaimer { padding: 0 22px 18px; color: var(--muted); font-size: .72rem; }
+
+    .decision-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .decision-card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card); padding: 18px; box-shadow: var(--shadow-small); min-height: 210px; display: flex; flex-direction: column; }
+    .decision-card h3 { margin: 12px 0 7px; font-size: 1.25rem; }
+    .decision-card p { color: var(--muted); font-size: .8rem; }
+    .decision-card .decision-bottom { margin-top: auto; padding-top: 16px; }
+    .places-toolbar { margin-top: 30px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .filter-group { display: flex; gap: 6px; flex-wrap: wrap; }
+    .filter-group button { border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 8px 11px; cursor: pointer; font-size: .73rem; font-weight: 800; color: var(--muted); }
+    .filter-group button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .place-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; margin-top: 14px; }
+    .place-card { border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-lg); box-shadow: var(--shadow-small); overflow: hidden; }
+    .place-card[hidden] { display: none; }
+    .place-card summary { list-style: none; cursor: pointer; padding: 18px; }
+    .place-card summary::-webkit-details-marker { display: none; }
+    .place-card summary::after { content: "+"; float: right; width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; margin-top: -4px; font-weight: 800; }
+    .place-card[open] summary::after { content: "−"; }
+    .place-title { display: flex; gap: 8px; align-items: center; padding-right: 34px; }
+    .place-title h3 { margin: 0; font-size: 1.15rem; }
+    .place-brief { color: var(--muted); font-size: .78rem; margin-top: 8px; }
+    .place-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .place-body { padding: 0 18px 18px; border-top: 1px solid var(--line); }
+    .fact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; padding-top: 14px; }
+    .fact { border-radius: 12px; background: var(--paper-2); padding: 10px; }
+    .fact span { color: var(--muted); font-size: .72rem; text-transform: uppercase; letter-spacing: .09em; font-weight: 800; display: block; }
+    .fact strong { font-size: .77rem; display: block; margin-top: 3px; }
+    .review-note { margin-top: 12px; display: grid; gap: 8px; font-size: .77rem; }
+    .review-note div { display: flex; gap: 8px; }
+    .review-note b { min-width: 54px; }
+    .place-links { margin-top: 14px; display: flex; gap: 7px; flex-wrap: wrap; }
+
+    .food-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 13px; }
+    .food-card { border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--card); padding: 18px; box-shadow: var(--shadow-small); }
+    .rank { font-family: "Fraunces", Georgia, serif; font-size: 2.2rem; line-height: 1; color: var(--moss); }
+    .food-card h3 { margin: 9px 0 6px; }
+    .food-card p { color: var(--muted); font-size: .8rem; }
+    .food-card .place-chips { margin-top: 14px; }
+    .food-card { position: relative; overflow: hidden; }
+    .food-card .eyebrow { text-transform: uppercase; letter-spacing: .11em; color: var(--muted); font-size: .65rem; font-weight: 800; }
+    .food-card .proof { margin-top: 13px; padding-top: 12px; border-top: 1px solid var(--line); display: grid; gap: 6px; color: var(--muted); font-size: .71rem; }
+    .food-card .proof strong { color: var(--ink); }
+    .food-card .food-actions { margin-top: 13px; display: flex; flex-wrap: wrap; gap: 7px; }
+    .food-intel { margin-bottom: 15px; border: 1px solid rgba(47,93,72,.28); border-radius: 18px; background: var(--moss-soft); padding: 15px 16px; display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; }
+    .food-intel p { color: var(--muted); font-size: .78rem; margin-top: 3px; }
+    .social-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 6px 9px; background: var(--card-solid); border: 1px solid var(--line); font-size: .67rem; font-weight: 800; }
+    .taste-radar { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; margin: -2px 0 16px; padding: 12px 14px; border: 1px dashed var(--line-strong); border-radius: 16px; }
+    .taste-radar strong { font-size: .75rem; margin-right: 3px; }
+    .taste-radar small { width: 100%; color: var(--muted); font-size: .68rem; }
+
+    .prep-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 16px; }
+    .check-panel, .logistics-panel { border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-xl); box-shadow: var(--shadow); padding: 22px; }
+    .progress-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 15px 0 18px; }
+    .progress-track { height: 9px; background: var(--paper-2); border-radius: 999px; overflow: hidden; flex: 1; }
+    .progress-fill { height: 100%; background: var(--moss); width: 0; transition: width .3s ease; }
+    .progress-label { font-size: .76rem; font-weight: 800; color: var(--muted); white-space: nowrap; }
+    .checklist { display: grid; gap: 8px; }
+    .check-item { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; border: 1px solid var(--line); background: var(--card-solid); border-radius: 14px; padding: 12px; cursor: pointer; }
+    .check-item input { width: 19px; height: 19px; accent-color: var(--moss); margin-top: 1px; }
+    .check-item strong { display: block; font-size: .82rem; }
+    .check-item span { color: var(--muted); font-size: .74rem; display: block; margin-top: 2px; }
+    .logistics-list { display: grid; gap: 10px; margin-top: 16px; }
+    .logistic { padding: 14px; border-radius: 15px; background: var(--card-solid); border: 1px solid var(--line); }
+    .logistic-top { display: flex; gap: 10px; align-items: center; font-weight: 800; font-size: .85rem; }
+    .logistic p { color: var(--muted); font-size: .74rem; margin-top: 5px; }
+
+    .source-panel { border: 1px solid var(--line); background: var(--card); border-radius: var(--radius-xl); padding: 22px; box-shadow: var(--shadow); }
+    .source-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-top: 16px; }
+    .source-link { display: flex; align-items: flex-start; gap: 10px; text-decoration: none; border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: var(--card-solid); transition: transform .2s ease, border-color .2s ease; }
+    .source-link:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .source-link strong { display: block; font-size: .78rem; }
+    .source-link span { display: block; color: var(--muted); font-size: .74rem; margin-top: 2px; }
+    .evidence-snapshot { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 22px; }
+    .evidence-stat { border: 1px solid var(--line); border-radius: 18px; background: var(--card-solid); padding: 16px; min-height: 124px; display: flex; flex-direction: column; justify-content: space-between; }
+    .evidence-stat strong { font-family: "Fraunces", Georgia, serif; font-size: 2rem; line-height: 1; color: var(--moss); }
+    .evidence-stat span { font-size: .78rem; font-weight: 800; margin-top: 10px; }
+    .evidence-stat small { display: block; color: var(--muted); font-size: .66rem; margin-top: 5px; line-height: 1.35; }
+    .method-card { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(260px, .6fr); gap: 12px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper-2); padding: 16px; }
+    .method-card h3 { margin: 0 0 6px; font-size: 1.12rem; }
+    .method-card p { color: var(--muted); font-size: .76rem; }
+    .evidence-legend { display: flex; flex-wrap: wrap; gap: 6px; align-content: flex-start; }
+    .strong-source-head { display: flex; align-items: end; justify-content: space-between; gap: 14px; margin-top: 24px; }
+    .strong-source-head h3 { margin: 0; }
+    .strong-source-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; margin-top: 10px; }
+    .strong-source { border: 1px solid var(--line); background: var(--card-solid); border-radius: 15px; padding: 13px; text-decoration: none; display: grid; gap: 7px; transition: transform .2s ease, border-color .2s ease; }
+    .strong-source:hover { transform: translateY(-2px); border-color: var(--line-strong); }
+    .strong-source b { font-size: .78rem; }
+    .strong-source span { color: var(--muted); font-size: .69rem; }
+    .audit-details { margin-top: 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--card-solid); overflow: hidden; }
+    .audit-details summary { cursor: pointer; padding: 15px 16px; font-weight: 800; display: flex; align-items: center; justify-content: space-between; gap: 12px; list-style: none; }
+    .audit-details summary::-webkit-details-marker { display: none; }
+    .audit-details summary::after { content: "+"; width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; }
+    .audit-details[open] summary::after { content: "−"; }
+    .audit-body { padding: 0 16px 16px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+    .audit-row { border: 1px solid var(--line); border-radius: 13px; padding: 11px 12px; }
+    .audit-row strong { display: block; font-size: .76rem; }
+    .audit-row span { display: block; color: var(--muted); font-size: .69rem; margin-top: 3px; }
+    .source-count-note { margin-top: 14px; color: var(--muted); font-size: .69rem; }
+    .backup-strip { margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+    .backup-card { border: 1px dashed var(--line-strong); border-radius: 16px; padding: 14px; background: color-mix(in srgb, var(--card-solid) 72%, transparent); }
+    .backup-card strong { display: block; font-size: .8rem; }
+    .backup-card p { color: var(--muted); font-size: .7rem; margin-top: 4px; }
+    .backup-card .food-actions { margin-top: 10px; }
+
+    footer { padding: 54px 0 28px; color: var(--muted); font-size: .75rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 20px; }
+
+    .mobile-nav { position: fixed; z-index: 100; left: 10px; right: 10px; bottom: 10px; bottom: max(10px, env(safe-area-inset-bottom)); height: var(--nav-height); display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(22px); border-radius: 21px; box-shadow: var(--shadow); padding: 6px; }
+    .mobile-nav a { text-decoration: none; display: grid; place-items: center; align-content: center; gap: 3px; border-radius: 15px; font-size: .72rem; font-weight: 800; color: var(--muted); }
+    .mobile-nav a.active { background: var(--ink); color: var(--paper); }
+    .mobile-nav .icon { width: 17px; height: 17px; }
+
+    .toast { position: fixed; right: 18px; bottom: calc(var(--nav-height) + 24px); z-index: 200; background: var(--ink); color: var(--paper); border-radius: 14px; padding: 12px 14px; box-shadow: var(--shadow); max-width: 320px; font-size: .76rem; font-weight: 700; transform: translateY(20px); opacity: 0; pointer-events: none; transition: .25s ease; }
+    .toast.show { transform: translateY(0); opacity: 1; }
+
+    @media (min-width: 981px) {
+      body { padding-bottom: 0; }
+      .mobile-nav { display: none; }
+      .hero-content { padding-top: 70px; }
+      .planner-layout { align-items: start; }
+      .map-panel { position: sticky; top: 18px; }
+    }
+
+    @media (max-width: 980px) {
+      .metric-grid { grid-template-columns: repeat(2, 1fr); }
+      .day-glance { grid-template-columns: 1fr; }
+      .planner-layout { grid-template-columns: 1fr; grid-template-areas: "clock" "timeline" "options"; gap: 16px; }
+      .map-panel { min-height: auto; }
+      .decision-grid { grid-template-columns: repeat(2, 1fr); }
+      .place-grid { grid-template-columns: repeat(2, 1fr); }
+      .food-grid { grid-template-columns: 1fr; }
+      .prep-layout { grid-template-columns: 1fr; }
+      .evidence-snapshot { grid-template-columns: repeat(2, 1fr); }
+      .strong-source-grid { grid-template-columns: repeat(2, 1fr); }
+      .backup-strip { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .shell { width: min(calc(100% - 20px), var(--max)); }
+      .section { padding-top: 54px; }
+      .topbar { min-height: 66px; }
+      .hero { min-height: auto; }
+      .hero-content { padding: 30px 0 46px; }
+      h1 { font-size: clamp(2.7rem, 15vw, 4.8rem); }
+      .mobile-quick { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 8px; margin-top: 14px; }
+      .mode-wrap { margin-top: 22px; }
+      .segmented { grid-template-columns: 1fr; }
+      .segmented button { text-align: left; padding-inline: 14px; }
+      .metric-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+      .metric { padding: 14px; min-height: 104px; }
+      .metric .value { font-size: 1.45rem; }
+      .glance-card { min-height: 160px; }
+      .section-head { align-items: flex-start; flex-direction: column; }
+      .day-summary { grid-template-columns: 1fr; padding: 20px 17px 15px; }
+      .summary-stats { justify-content: flex-start; }
+      .timeline { padding: 8px 12px 20px; }
+      .timeline-event { grid-template-columns: 56px 20px 1fr; gap: 8px; }
+      .timeline-event:not(:last-child)::after { left: 66px; }
+      .event-card { padding: 13px; }
+      .event-top { flex-direction: column; gap: 7px; }
+      .time-field { grid-template-columns: 1fr; gap: 7px; }
+      .clock-panel, .options-panel { padding: 16px; }
+      .clock-panel .section-kicker { margin-bottom: 4px; }
+      .clock-panel > h3 { font-size: 1.55rem; line-height: 1.08; }
+      .clock-panel > .subtle { font-size: .74rem !important; }
+      .time-lab { margin-top: 12px; padding: 12px; }
+      .time-lab-head { flex-direction: row; align-items: center; }
+      .time-lab-head p { display: none; }
+      .reset-button { min-height: 44px; }
+      .duration-control { padding: 10px; }
+      .duration-control-head { align-items: flex-start; }
+      .duration-stepper { grid-template-columns: 44px minmax(58px, auto) 44px; }
+      .duration-stepper button { width: 44px; min-height: 44px; }
+      .duration-best { font-size: .68rem; }
+      .day-tabs button, .map-switch button, .text-button, .link-button { min-height: 44px; }
+      .switch { width: 48px; height: 44px; }
+      .switch-track { inset: 8.5px 1px; }
+      .map-head { flex-direction: column; }
+      .map-switch { justify-content: flex-start; }
+      #routeMap { height: 360px; }
+      .decision-grid, .place-grid { grid-template-columns: 1fr; }
+      .source-list { grid-template-columns: 1fr; }
+      .evidence-snapshot { grid-template-columns: 1fr 1fr; }
+      .evidence-stat { min-height: 112px; padding: 14px; }
+      .method-card { grid-template-columns: 1fr; }
+      .strong-source-grid { grid-template-columns: 1fr; }
+      .audit-body { grid-template-columns: 1fr; }
+      .fact-grid { grid-template-columns: 1fr; }
+      .toast { left: 12px; right: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+
+    @media print {
+      .mobile-nav, .top-actions, .mode-wrap, .clock-panel, .options-panel, .map-switch, .toast { display: none !important; }
+      body { background: white; color: black; padding: 0; }
+      .hero { min-height: auto; }
+      .section { padding-top: 28px; break-inside: avoid; }
+      .panel, .place-card, .decision-card, .food-card, .check-panel, .logistics-panel, .source-panel { box-shadow: none; background: white; }
+      details { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to itinerary</a>
+
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m3 20 6.5-11 3 5 2-3 6.5 9H3Z"/><path d="m7.7 12 1.8-3 1.8 3"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.41M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5 8.5 8.5 0 1 0 20.5 14.3Z"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 17-1 2v1h2l1-2h10l1 2h2v-1l-1-2-1.5-7H6.5L5 17Z"/><path d="M6.5 10 8 6h8l1.5 4M7 14h.01M17 14h.01"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h3a3 3 0 0 0 3-3v-2a3 3 0 0 0-3-3H9a3 3 0 0 1-3-3V7a2 2 0 0 1 2-2h8"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 17a4 4 0 1 1 1-7.9A5 5 0 0 1 18 10a3.5 3.5 0 0 1-.5 7H7Z"/><path d="m8 20-1 2M13 20l-1 2M18 20l-1 2"/></symbol>
+    <symbol id="i-wine" viewBox="0 0 24 24"><path d="M7 3h10l-1 7a4 4 0 0 1-8 0L7 3Z"/><path d="M12 14v7M9 21h6"/></symbol>
+    <symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v8M4 3v5a3 3 0 0 0 6 0V3M7 11v10M15 3v18M15 3c3 2 4 5 4 8h-4"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="m12 3-4 6h2l-4 6h5v6h2v-6h5l-4-6h2l-4-6Z"/></symbol>
+    <symbol id="i-temple" viewBox="0 0 24 24"><path d="M3 21h18M5 21v-8h14v8M4 13l8-6 8 6M9 21v-5h6v5M8 7l4-4 4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 13v6H5V6h6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-2-2 2c-3.7-1.6-6.4-4.3-8-8l2-2-2-4Z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  </svg>
+
+  <header class="hero" id="overview">
+    <div class="shell">
+      <div class="topbar">
+        <div class="brand"><span class="brand-mark"><svg class="icon"><use href="#i-mountain"/></svg></span> Monsoon Atlas</div>
+        <div class="top-actions">
+          <button class="icon-button" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+            <svg class="icon theme-sun"><use href="#i-sun"/></svg>
+            <svg class="icon theme-moon" hidden><use href="#i-moon"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-content">
+        <div class="route-kicker"><svg class="icon"><use href="#i-route"/></svg> Thu 20 Aug — Sat 22 Aug 2026 · 2 nights</div>
+        <h1>Surat to the<br/>rainy hills.</h1>
+        <p class="hero-lede">A calm road trip anchored at <strong>StayVista at Oriana Palms, Vihigaon</strong>—with one worthwhile winery, one short ghat-view window, and enough empty space to actually enjoy the villa.</p>
+        <div class="hero-decision"><svg class="icon icon-lg"><use href="#i-check"/></svg><span><strong>Planner verdict:</strong> Vallonné earns the drive. Sula is an optional long-day swap. Trimbakeshwar, Ashoka Waterfall and Bhavali Dam are not in the default plan.</span></div>
+        <div class="mobile-quick" id="mobileQuick"></div>
+
+        <div class="mode-wrap" aria-labelledby="modeLabel">
+          <div class="mode-label" id="modeLabel">Choose trip tempo</div>
+          <div class="segmented" role="group" aria-label="Itinerary mode">
+            <button type="button" data-mode="relaxed" aria-pressed="false">Villa-first relaxed</button>
+            <button type="button" data-mode="balanced" aria-pressed="true">Balanced · recommended</button>
+            <button type="button" data-mode="explore" aria-pressed="false">Explore more</button>
+          </div>
+        </div>
+
+        <div class="metric-grid" id="heroMetrics" aria-live="polite"></div>
+        <div class="day-glance" id="dayGlance"></div>
+
+        <div class="weather-ribbon">
+          <svg class="icon icon-lg"><use href="#i-rain"/></svg>
+          <div><strong>Monsoon operating rule</strong><p>Rain is expected on all three days, with Friday the wettest in the dossier. Viewpoints are opportunistic; winery bookings and villa time are the robust anchors.</p></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section" id="plan">
+      <div class="shell">
+        <div class="section-head">
+          <div><p class="section-kicker">The plan</p><h2>One clear day at a time.</h2></div>
+          <p class="subtle" style="max-width:440px">Times are interactive planning windows—not promises. Change departure/start times and the flexible parts recalculate while winery anchors and monsoon buffers stay explicit.</p>
+        </div>
+
+        <div class="planner-layout">
+          <section class="panel clock-panel" aria-labelledby="refineTitle">
+            <p class="section-kicker">Make it yours</p>
+            <h3 id="refineTitle">Set the clock first.</h3>
+            <p class="subtle" style="font-size:.78rem">Choose the group's real start times before reading the schedule. Flexible parts recalculate locally; winery sessions remain booking anchors.</p>
+
+            <div class="time-lab" aria-labelledby="clockTitle">
+              <div class="time-lab-head">
+                <div><strong id="clockTitle"><svg class="icon"><use href="#i-clock"/></svg> Trip clock</strong><p>Pick the times your group actually wants.</p></div>
+                <button class="reset-button" id="resetTimes" type="button">Reset clock</button>
+              </div>
+              <div class="time-grid">
+                <label class="time-field"><span><b>Thursday · leave Surat</b><small>Default is 5:00 AM. Early arrival is not assumed to mean early check-in.</small></span><input id="thuDeparture" type="time" min="04:00" max="10:00" step="300" value="05:00" /></label>
+                <label class="time-field"><span><b>Friday · start breakfast/day</b><small>Late starts automatically drop flexible scenery before fixed winery windows.</small></span><input id="friStart" type="time" min="05:30" max="09:30" step="300" value="07:30" /></label>
+                <label class="time-field"><span><b>Saturday · wheels rolling</b><small>Return ETA and pre-departure villa time move with this.</small></span><input id="satDeparture" type="time" min="09:00" max="14:00" step="300" value="11:00" /></label>
+              </div>
+              <div class="time-select-wrap">
+                <label for="roadStopSelect">Thursday road-trip add-on</label>
+                <select class="time-select" id="roadStopSelect">
+                  <option value="none">No extra stop · direct after breakfast</option>
+                  <option value="jawhar">Jawhar / Hanuman Point scenic pause · +35 min</option>
+                  <option value="slowbreakfast">Longer breakfast + tea · +25 min</option>
+                </select>
+                <p>Jawhar is the only sightseeing add-on here because it lies on the planning corridor; the map uses a schematic Jawhar position and opens the exact Hanuman Point search.</p>
+              </div>
+              <div class="clock-status" id="timeStatus" role="status" aria-live="polite"></div>
+              <div class="plan-reset-actions">
+                <button class="reset-button primary" id="resetPlan" type="button">Restore recommended plan</button>
+                <p class="reset-hint">Reset clock changes only the three start times. Restore recommended also returns Balanced mode, Vallonné, stop durations and optional choices to the researched defaults; checklist progress stays untouched.</p>
+              </div>
+            </div>
+          </section>
+
+          <div class="timeline-column">
+            <div class="day-tabs" role="tablist" aria-label="Trip days">
+              <button id="dayTab1" type="button" role="tab" data-day="1" aria-controls="timelinePanel" aria-selected="true" tabindex="0">Thu · Arrival</button>
+              <button id="dayTab2" type="button" role="tab" data-day="2" aria-controls="timelinePanel" aria-selected="false" tabindex="-1">Fri · Main day</button>
+              <button id="dayTab3" type="button" role="tab" data-day="3" aria-controls="timelinePanel" aria-selected="false" tabindex="-1">Sat · Return</button>
+            </div>
+            <div class="panel" id="timelinePanel" role="tabpanel" aria-labelledby="dayTab1" tabindex="0">
+              <div class="day-summary" id="daySummary" aria-live="polite"></div>
+              <div class="timeline" id="timeline"></div>
+            </div>
+          </div>
+
+          <aside class="panel options-panel" aria-labelledby="optionsTitle">
+            <p class="section-kicker">Optional tuning</p>
+            <h3 id="optionsTitle">Only change what earns its time.</h3>
+            <p class="subtle" style="font-size:.78rem">These are secondary choices. They stay below the itinerary on mobile so the clock and core day plan remain the primary flow.</p>
+            <div class="control-list">
+              <div class="toggle-row">
+                <div><strong>Use Grover instead of Vallonné</strong><p>Better tour depth/value; less destination-dining appeal.</p></div>
+                <label class="switch"><input id="groverToggle" type="checkbox" aria-label="Use Grover instead of Vallonné"/><span class="switch-track"></span></label>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Add an Igatpuri local bite Friday</strong><p>New Bombay Hotel: misal/vada rassa, kanda bhaji, jalebi and chai. The planner sacrifices a flexible stop rather than extending the day.</p></div>
+                <label class="switch"><input id="localBiteToggle" type="checkbox" aria-label="Add New Bombay Hotel local food stop on Friday"/><span class="switch-track"></span></label>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Baithak dinner on Friday</strong><p>Add a very-close group dinner; otherwise eat at the villa.</p></div>
+                <label class="switch"><input id="baithakToggle" type="checkbox" aria-label="Use Baithak dinner on Friday"/><span class="switch-track"></span></label>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Ashoka check on Saturday</strong><p>Only adds a short visit if the host confirms reopening that morning.</p></div>
+                <label class="switch"><input id="ashokaToggle" type="checkbox" aria-label="Add conditional Ashoka Waterfall check on Saturday"/><span class="switch-track"></span></label>
+              </div>
+            </div>
+            <div class="logic-note" id="logicNote">The balanced plan keeps roughly half of Friday unscheduled at the villa after the main outing.</div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="map">
+      <div class="shell">
+        <div class="section-head">
+          <div><p class="section-kicker">Geographic context</p><h2>The villa is the anchor.</h2></div>
+          <p class="subtle" style="max-width:450px">Tap a marker to connect it with the itinerary. Friday automatically changes when you switch trip mode or winery.</p>
+        </div>
+        <div class="panel map-panel">
+          <div class="map-head">
+            <div><h3>Coordinate-based route sketch</h3><p class="subtle" style="font-size:.76rem">Numbered stops follow itinerary order.</p></div>
+            <div class="map-switch" role="group" aria-label="Map day">
+              <button type="button" data-map-day="all" aria-pressed="true">Whole trip</button>
+              <button type="button" data-map-day="1" aria-pressed="false">Thursday</button>
+              <button type="button" data-map-day="2" aria-pressed="false">Friday</button>
+              <button type="button" data-map-day="3" aria-pressed="false">Saturday</button>
+            </div>
+          </div>
+          <div class="map-stage">
+            <svg id="routeMap" viewBox="0 0 1000 560" role="img" aria-labelledby="mapTitle mapDesc">
+              <title id="mapTitle">Schematic geographic map of the Surat to Oriana Palms trip</title>
+              <desc id="mapDesc">A coordinate-based visualization with straight segments between stops. It is not road navigation.</desc>
+            </svg>
+          </div>
+          <div class="map-detail" id="mapDetail" aria-live="polite"></div>
+          <p class="map-disclaimer"><strong>Honest map note:</strong> lines are coordinate-to-coordinate context, not routed roads. Use Google Maps live navigation for actual turns, closures and traffic.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="places">
+      <div class="shell">
+        <div class="section-head">
+          <div><p class="section-kicker">Evidence-led decisions</p><h2>What deserves your time.</h2></div>
+          <p class="subtle" style="max-width:450px">Ratings are August 18 dossier snapshots. Operational risk and time cost matter more than stars.</p>
+        </div>
+
+        <div class="decision-grid">
+          <article class="decision-card"><span class="chip wine">Include</span><h3>Vallonné</h3><p>Best experience-to-drive ratio: lake-facing estate, intimate tasting and a proper destination lunch.</p><div class="decision-bottom"><span class="chip">Reserve Friday</span></div></article>
+          <article class="decision-card"><span class="chip amber">Mode swap</span><h3>Sula + York</h3><p>Worthwhile only as the entire Friday plan. Famous and polished, but it converts the villa trip into a Nashik road day.</p><div class="decision-bottom"><span class="chip">Explore mode only</span></div></article>
+          <article class="decision-card"><span class="chip danger">Skip</span><h3>Trimbakeshwar</h3><p>Shravan queues, traffic controls and parking/shuttle uncertainty create a realistic 5–7 hour time cost.</p><div class="decision-bottom"><span class="chip">Unless darshan is primary</span></div></article>
+          <article class="decision-card"><span class="chip danger">Conditional / skip</span><h3>Waterfalls</h3><p>Ashoka had a recent closure report; Bhavali has fresh safety and access concerns. Do not build the trip around either.</p><div class="decision-bottom"><span class="chip">Host status outranks reels</span></div></article>
+        </div>
+
+        <div class="food-intel" style="margin-top:16px"><svg class="icon icon-lg"><use href="#i-check"/></svg><div><strong>Completeness audit · one useful addition</strong><p>Bhatsa River Valley is now included as a short Camel Valley companion. The audit also adds Dhamma Giri and better pure-veg / nature-café fallbacks, but none is strong enough to displace protected villa time or the Friday winery core.</p></div></div>
+
+        <div class="places-toolbar">
+          <div><h3 style="margin:0">Place notes</h3><p class="subtle" style="font-size:.75rem">Open only what you need.</p></div>
+          <div class="filter-group" role="group" aria-label="Filter places">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="must" aria-pressed="false">Must do</button>
+            <button type="button" data-filter="optional" aria-pressed="false">Optional</button>
+            <button type="button" data-filter="skip" aria-pressed="false">Skip</button>
+          </div>
+        </div>
+        <div class="place-grid" id="placeGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="food">
+      <div class="shell">
+        <div class="section-head">
+          <div><p class="section-kicker">Local food + café intelligence</p><h2>Leave the villa only when the bite earns it.</h2></div>
+          <p class="subtle" style="max-width:470px">Fresh pass: recent reviews + indexed Instagram evidence + official venue accounts. Social posts validate vibe and current activity; they do not override opening hours or safety.</p>
+        </div>
+        <div class="food-intel"><svg class="icon icon-lg"><use href="#i-food"/></svg><div><strong>What changed after the social-media pass</strong><p>Igatpuri has a worthwhile old-school local-food stop. Nashik has better “experience” breakfasts and prettier cafés—but they only make sense when you are already doing the Explore-mode drive. Do not burn two villa hours just for an Instagram-famous plate.</p></div></div>
+        <div class="taste-radar"><strong>Local taste radar</strong><span class="chip">Misal pav</span><span class="chip">Vada rassa</span><span class="chip">Kanda bhaji</span><span class="chip">Kothimbir wadi</span><span class="chip">Mirchi thecha</span><span class="chip">Vada pav</span><span class="chip">Tambda gravy · non-veg</span><small>These are regional things worth noticing—not a checklist. Availability varies by venue; choose what is fresh rather than forcing every dish.</small></div>
+        <div class="food-grid">
+          <article class="food-card"><div class="rank">01</div><div class="eyebrow">Igatpuri · local classic</div><h3>New Bombay Hotel</h3><p>Best local bite near the Friday cluster. A simple station-side place rather than a polished café: recent diners repeatedly mention misal pav, vada/rassa, kanda bhaji, jalebi and hot chai; malai barfi is an old signature.</p><div class="place-chips"><span class="chip moss">Best local detour</span><span class="chip">≈35–45 min</span><span class="chip">Veg friendly</span></div><div class="proof"><span><strong>Recent signal:</strong> 2025–26 review trail is still active; rainy-evening snacks get consistent praise.</span><span><strong>Order:</strong> special misal / vada rassa + bhaji + chai; add malai barfi if available.</span></div><div class="food-actions"><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=New+Bombay+Hotel+Igatpuri" target="_blank" rel="noopener">Google Maps</a><a class="link-button" href="https://wanderlog.com/place/details/3308732/new-bombay-hotel" target="_blank" rel="noopener">Recent reviews</a></div></article>
+
+          <article class="food-card"><div class="rank">02</div><div class="eyebrow">Nashik · destination breakfast</div><h3>Sadhana Chulivarchi Misal</h3><p>The strongest heritage-misal experience in the research layer: wood-fired/chulha preparation, village-style setting and a long local reputation. Official pricing currently lists misal around ₹120.</p><div class="place-chips"><span class="chip wine">Explore mode</span><span class="chip">08:00–15:00</span><span class="social-badge">Instagram · @sadhanamisal</span></div><div class="proof"><span><strong>Recent social:</strong> a recent indexed travel reel reached at 07:30 on a weekday; food was ready at 08:00 and the creator specifically noted weekend crowding.</span><span><strong>Best use:</strong> early Nashik breakfast if misal matters more than an extra winery/café stop.</span></div><div class="food-actions"><a class="link-button" href="https://www.sadhanamisal.com/" target="_blank" rel="noopener">Official</a><a class="link-button" href="https://www.instagram.com/sadhanamisal/" target="_blank" rel="noopener">Instagram</a></div></article>
+
+          <article class="food-card"><div class="rank">03</div><div class="eyebrow">Nashik · scenic local experience</div><h3>Grape Embassy & Zatka Misal</h3><p>More visual and relaxed than a standard misal shop: tables sit under real grape vines. Current review volume is large, with recent praise for misal, jaggery jalebi, batata wada and the setting.</p><div class="place-chips"><span class="chip wine">Explore mode</span><span class="chip">★ ≈4.4 · ≈14.3k</span><span class="social-badge">Instagram · @grape_embassy</span></div><div class="proof"><span><strong>Watch:</strong> long weekends can become token-and-queue heavy; recent comments also flag washroom hygiene inconsistency.</span><span><strong>Hours conflict:</strong> current listings cluster around 08:30–15:30; the venue site has a broader window. Call before building a day around it.</span></div><div class="food-actions"><a class="link-button" href="https://grapeembassy.com/" target="_blank" rel="noopener">Official</a><a class="link-button" href="https://www.instagram.com/grape_embassy/" target="_blank" rel="noopener">Instagram</a></div></article>
+
+          <article class="food-card"><div class="rank">04</div><div class="eyebrow">Near villa · pretty rain fallback</div><h3>Café Fusion / Baithak · Manas</h3><p>The closest genuinely pleasant “go out, but don’t make it a mission” option. Café Fusion is the brighter all-day-dining space; Baithak is warmer and more Indian. Recent monsoon reviews mention ambience/views and solid food.</p><div class="place-chips"><span class="chip moss">≈5 km from villa</span><span class="chip">Mixed-age friendly</span><span class="social-badge">Instagram · @manaslifestyleresortigatpuri</span></div><div class="proof"><span><strong>Try:</strong> Maharashtrian/Indian food, pakoras, or ask about fresh kharda; resort menus vary.</span><span><strong>Important:</strong> call first to confirm outside-guest dining/access and current restaurant hours.</span></div><div class="food-actions"><a class="link-button" href="https://manaslifestyleresort.in/dining/" target="_blank" rel="noopener">Dining page</a><a class="link-button" href="https://www.instagram.com/manaslifestyleresortigatpuri/" target="_blank" rel="noopener">Instagram</a></div></article>
+
+          <article class="food-card"><div class="rank">05</div><div class="eyebrow">Nashik · beautiful café</div><h3>La Vitis · Hydroponic Farm Bistro</h3><p>The strongest researched “pretty café to actually chill at” option: a green hydroponic-farm setting with farm-to-table positioning, handcrafted coffee, salads and pizzas. It sits in the Gangapur Road / Ganga Wadi cluster, close to Grape Embassy rather than near the villa.</p><div class="place-chips"><span class="chip wine">Explore mode</span><span class="chip">★ 4.6 · ≈136 local ratings</span><span class="chip moss">11:00–22:30 official menu</span></div><div class="proof"><span><strong>Try:</strong> garden-fresh pizza, salad + coffee; the current menu lists Margherita ₹400, veggie pizzas around ₹430–490 and espresso drinks around ₹150–220.</span><span><strong>Social signal:</strong> recent local coverage attributes ambience photos to the venue’s official Instagram and describes the calm indoor-farm aesthetic. Exact Instagram handle was not reliably exposed by search, so use the official site rather than a guessed account.</span></div><div class="food-actions"><a class="link-button" href="https://www.lavitis.in/" target="_blank" rel="noopener">Official</a><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=La+Vitis+Gangapur+Road+Nashik" target="_blank" rel="noopener">Google Maps</a></div></article>
+
+          <article class="food-card"><div class="rank">06</div><div class="eyebrow">Nashik · coffee-first</div><h3>La Barista · Gangapur Road</h3><p>A stronger current coffee signal than the generic café lists: recent reviews repeatedly praise the coffee range and quality. Useful as a short urban reset if you are already in the Gangapur/Sula side of Nashik.</p><div class="place-chips"><span class="chip wine">Explore mode</span><span class="chip">Coffee stop</span><span class="chip amber">Parking can be awkward</span></div><div class="proof"><span><strong>Recent reviews:</strong> wider-than-usual coffee selection and strong coffee feedback in 2026.</span><span><strong>Hours:</strong> listings conflict by roughly 1–2 hours; safest after 10:00/11:00 rather than an early-morning anchor.</span></div><div class="food-actions"><a class="link-button" href="https://linktr.ee/La_Barista" target="_blank" rel="noopener">Official links</a><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=La+Barista+Gangapur+Road+Nashik" target="_blank" rel="noopener">Google Maps</a></div></article>
+
+          <article class="food-card"><div class="rank">07</div><div class="eyebrow">Winery · destination lunch</div><h3>Yelloh at Vallonné</h3><p>Still the best meal woven into the recommended outing: lake/vineyard context, pairing and no extra transfer. It remains higher-value for this trip than driving separately to Nashik for a café.</p><div class="place-chips"><span class="chip wine">Recommended Friday</span><span class="chip">₹₹₹</span><span class="chip moss">Veg available</span></div><div class="proof"><span><strong>Why it stays:</strong> one drive buys the tasting, scenery and lunch together.</span><span><strong>Check:</strong> reserve the table and confirm current menu/vegetarian options.</span></div><div class="food-actions"><a class="link-button" href="https://www.vallonnevineyards.com/" target="_blank" rel="noopener">Official</a></div></article>
+        </div>
+        <div class="backup-strip" aria-label="Food backups that are useful but not destination stops">
+          <article class="backup-card"><span class="chip">Pure veg / Jain</span><strong>Hotel Ashwin · Igatpuri</strong><p>A more credible pure-veg fallback than forcing Spicedella. Officially 100% vegetarian/Jain; useful when you are already in Igatpuri town.</p><div class="food-actions"><a class="link-button" href="https://www.hotelashwin.com/dining/" target="_blank" rel="noopener">Official dining</a><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=Hotel+Ashwin+Igatpuri" target="_blank" rel="noopener">Maps</a></div></article>
+          <article class="backup-card"><span class="chip">Pure veg</span><strong>Greenland Pure Veg</strong><p>High-volume functional family option with recent 2026 TripAdvisor activity. Keep it as a practical backup, not a sightseeing meal.</p><div class="food-actions"><a class="link-button" href="https://www.tripadvisor.com/Restaurant_Review-g1156428-d11871203-Reviews-Greenland_Pure_Veg_Family_Restaurant-Igatpuri_Nashik_District_Maharashtra.html" target="_blank" rel="noopener">Recent reviews</a><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=Greenland+Pure+Veg+Igatpuri" target="_blank" rel="noopener">Maps</a></div></article>
+          <article class="backup-card"><span class="chip moss">Nature café</span><strong>Roots Café · Touchwood Bliss</strong><p>A genuine nature-integrated café on Bhavali Dam Road. Attractive for a relaxed sit-down only if day-visitor / outside-guest access is confirmed first.</p><div class="food-actions"><a class="link-button" href="https://www.touchwoodbliss.com/roots-cafe.php" target="_blank" rel="noopener">Official</a><a class="link-button" href="https://www.google.com/maps/search/?api=1&query=Touchwood+Bliss+Igatpuri" target="_blank" rel="noopener">Maps</a></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="prep">
+      <div class="shell">
+        <div class="section-head">
+          <div><p class="section-kicker">Before departure</p><h2>Remove the fragile parts.</h2></div>
+          <p class="subtle" style="max-width:450px">The trip stays relaxed when the four volatile facts are checked before leaving Surat.</p>
+        </div>
+        <div class="prep-layout">
+          <section class="check-panel" aria-labelledby="checkTitle">
+            <h3 id="checkTitle" style="margin:0">Trip readiness</h3>
+            <div class="progress-row"><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span class="progress-label" id="progressLabel">0 / 9 ready</span></div>
+            <div class="checklist" id="checklist"></div>
+          </section>
+          <section class="logistics-panel" aria-labelledby="logisticsTitle">
+            <h3 id="logisticsTitle" style="margin:0">Critical logistics</h3>
+            <div class="logistics-list">
+              <div class="logistic"><div class="logistic-top"><svg class="icon"><use href="#i-car"/></svg> Route</div><p>Surat → Navsari/Chikhli → Valsad → Dharampur/Kaprada → Jawhar → Mokhada → Khodala/Vihigaon. Treat navigation as live; the dossier route is a planning corridor.</p></div>
+              <div class="logistic"><div class="logistic-top"><svg class="icon"><use href="#i-clock"/></svg> Time</div><p>Default departure is now 05:00 from Surat. Budget 5 h 15–6 h door-to-door with one stop; the planner recalculates ETA as you change the clock, while 6 h+ remains plausible in serious rain or NH48 waterlogging.</p></div>
+              <div class="logistic"><div class="logistic-top"><svg class="icon"><use href="#i-car"/></svg> Fuel + FASTag</div><p>Leave Surat full. Valsad/NH48 is the final convenient top-up and washroom zone before rural roads. Toll applies, but the exact FASTag total was not reliably verified.</p></div>
+              <div class="logistic"><div class="logistic-top"><svg class="icon"><use href="#i-wine"/></svg> Tasting</div><p>The driver returning to the villa must remain alcohol-free. Rural approaches and monsoon surfaces strengthen that requirement.</p></div>
+              <div class="logistic"><div class="logistic-top"><svg class="icon"><use href="#i-phone"/></svg> Useful contacts</div><p><strong>Vallonné:</strong> 92722 27773 / 97691 30305 · <strong>Grover tours:</strong> 88050 00822. Verify slot, dry-day status, lunch and road approach directly.</p></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="sources">
+      <div class="shell">
+        <div class="source-panel">
+          <div class="section-head" style="margin-bottom:0">
+            <div><p class="section-kicker">Evidence & provenance</p><h2 style="font-size:clamp(1.8rem,4vw,3rem)">Why this planner is evidence-backed.</h2></div>
+            <p class="subtle" style="max-width:440px">Research checked 18 August 2026. Official and government sources control hard facts; recent reviews and social posts are used to test current conditions, sentiment and vibe.</p>
+          </div>
+
+          <div class="evidence-snapshot" aria-label="Research depth">
+            <article class="evidence-stat"><strong>395</strong><span>Initial deep-research searches</span><small>The original dossier's research counter.</small></article>
+            <article class="evidence-stat"><strong>+35</strong><span>Follow-up websites reviewed</span><small>9-site social/local-food pass + 26-site café/verification pass.</small></article>
+            <article class="evidence-stat"><strong id="referenceCount">27</strong><span>Reference links preserved here</span><small>Direct links retained in this app for auditability.</small></article>
+            <article class="evidence-stat"><strong id="domainCount">24</strong><span>Distinct reference domains</span><small>Useful signal of source diversity; not a claim of unique pages searched.</small></article>
+          </div>
+
+          <div class="method-card">
+            <div><h3>Evidence standard</h3><p><strong>Hard facts</strong> such as official hours, tasting formats, booking contacts and visitor rules are anchored to first-party or government sources whenever available. <strong>Recent reviews/social</strong> are used for things official pages rarely capture well: crowding, road friction, food consistency, monsoon appearance and whether a place currently feels worth the detour. Conflicts are kept visible instead of averaged away.</p></div>
+            <div class="evidence-legend" aria-label="Evidence legend"><span class="chip moss">Official / government</span><span class="chip rain">Cross-checked</span><span class="chip wine">Recent social</span><span class="chip amber">Estimate / live-check</span></div>
+          </div>
+
+          <div class="strong-source-head"><div><p class="section-kicker">Strong anchors</p><h3>A few sources carrying the most weight.</h3></div><span class="chip">Direct links</span></div>
+          <div class="strong-source-grid" id="strongSourceList"></div>
+
+          <details class="audit-details">
+            <summary>Coverage audit · are we missing anything important?</summary>
+            <div class="audit-body">
+              <div class="audit-row"><strong>Base + Surat route · covered</strong><span>Exact villa anchor, practical corridor, buffers, fuel/washroom logic and a route-aligned Jawhar stop.</span></div>
+              <div class="audit-row"><strong>Winery choices · covered</strong><span>Vallonné, Grover, Sula and York represent the useful near-villa vs Nashik trade-off.</span></div>
+              <div class="audit-row"><strong>Nature · covered after audit</strong><span>Camel + newly added Bhatsa are the easy scenic pair. Ashoka/Bhavali remain conditional/skip; Tringalwadi remains an intentional trek swap.</span></div>
+              <div class="audit-row"><strong>Food + cafés · covered enough</strong><span>Local Igatpuri bite, pure-veg fallbacks, close-to-villa Manas, Nashik misal experiences and a few genuinely attractive cafés are represented.</span></div>
+              <div class="audit-row"><strong>Spiritual / cultural · covered</strong><span>Trimbakeshwar is explicitly evaluated; Dhamma Giri is now retained as a respectful optional visit, not treated like a photo stop.</span></div>
+              <div class="audit-row"><strong>Long detours · intentionally excluded</strong><span>Kalsubai, Bhandardara/Randha and similar half-day+ excursions are not omissions; they conflict with the two-night villa-first brief.</span></div>
+            </div>
+          </details>
+
+          <p class="source-count-note"><strong>Counting note:</strong> 395 and 35 are research-activity counts from separate passes, not 430 unique websites. Search engines often surface the same venue across official pages, review platforms and social mirrors. This final completeness audit is represented by the new direct references above rather than a guessed extra search-count, because the current web runner did not expose the same comparable “websites searched” counter. The app therefore reports preserved reference links and distinct domains separately.</p>
+
+          <div class="strong-source-head"><div><p class="section-kicker">Reference library</p><h3>Useful source links.</h3></div></div>
+          <div class="source-list" id="sourceList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner"><span>Monsoon Atlas · Surat ↔ Oriana Palms · 20–22 Aug 2026</span><span>All driving times are estimates with monsoon buffers. Recheck live conditions.</span></div>
+  </footer>
+
+  <nav class="mobile-nav" aria-label="Primary navigation">
+    <a href="#overview" data-nav="overview" class="active" aria-current="location"><svg class="icon"><use href="#i-home"/></svg>Overview</a>
+    <a href="#plan" data-nav="plan"><svg class="icon"><use href="#i-list"/></svg>Plan</a>
+    <a href="#map" data-nav="map"><svg class="icon"><use href="#i-map"/></svg>Map</a>
+    <a href="#places" data-nav="places"><svg class="icon"><use href="#i-tree"/></svg>Places</a>
+    <a href="#prep" data-nav="prep"><svg class="icon"><use href="#i-check"/></svg>Prep</a>
+  </nav>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const $ = (selector, root = document) => root.querySelector(selector);
+    const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
+
+    const mapUrls = {
+      villa: 'https://maps.app.goo.gl/PwhgS72tDRWkEjgF8',
+      surat: 'https://www.google.com/maps/search/?api=1&query=Surat%2C%20Gujarat',
+      valsad: 'https://www.google.com/maps/search/?api=1&query=Valsad%2C%20Gujarat',
+      camel: 'https://www.google.com/maps/search/?api=1&query=Camel+Valley+Viewpoint+Igatpuri',
+      ghatandevi: 'https://www.google.com/maps/search/?api=1&query=Ghatandevi+Temple+Igatpuri',
+      vallonne: 'https://www.google.com/maps/search/?api=1&query=Vallonne+Vineyards+Kavnai+Igatpuri',
+      grover: 'https://www.google.com/maps/search/?api=1&query=Grover+Zampa+Vineyards+Sanjegaon',
+      baithak: 'https://www.google.com/maps/search/?api=1&query=Baithak+Restaurant+Manas+Lifestyle+Resort+Igatpuri',
+      ashoka: 'https://www.google.com/maps/search/?api=1&query=Vihigaon+Ashoka+Waterfall',
+      tringalwadi: 'https://www.google.com/maps/search/?api=1&query=19.73778,73.536333',
+      bhavali: 'https://www.google.com/maps/search/?api=1&query=Bhavali+Dam+Igatpuri',
+      sula: 'https://www.google.com/maps/search/?api=1&query=20.0047,73.6870',
+      york: 'https://www.google.com/maps/search/?api=1&query=20.01188,73.67343',
+      trimbak: 'https://www.google.com/maps/search/?api=1&query=Trimbakeshwar+Temple',
+      grand: 'https://www.google.com/maps/search/?api=1&query=Hotel+Grand+Parivaar+Igatpuri',
+      foodhills: 'https://www.google.com/maps/search/?api=1&query=Food+Hills+Igatpuri',
+      spicedella: 'https://www.google.com/maps/search/?api=1&query=Spicedella+Pure+Veg+Igatpuri',
+      jawharpoint: 'https://www.google.com/maps/search/?api=1&query=Hanuman+Point+Jawhar+Maharashtra',
+      newbombay: 'https://www.google.com/maps/search/?api=1&query=New+Bombay+Hotel+Igatpuri',
+      sadhana: 'https://www.google.com/maps/search/?api=1&query=20.0215679,73.7212653',
+      grapeembassy: 'https://www.google.com/maps/search/?api=1&query=Grape+Embassy+Zatka+Misal+Nashik',
+      cafefusion: 'https://www.google.com/maps/search/?api=1&query=Cafe+Fusion+Manas+Lifestyle+Resort+Igatpuri',
+      labarista: 'https://www.google.com/maps/search/?api=1&query=La+Barista+Gangapur+Road+Nashik',
+      lavitis: 'https://www.google.com/maps/search/?api=1&query=La+Vitis+Gangapur+Road+Nashik',
+      bhatsa: 'https://www.google.com/maps/search/?api=1&query=Bhatsa+River+Valley+Viewpoint+Igatpuri',
+      dhammagiri: 'https://www.google.com/maps/search/?api=1&query=Dhamma+Giri+Vipassana+Igatpuri',
+      ashwin: 'https://www.google.com/maps/search/?api=1&query=Hotel+Ashwin+Igatpuri',
+      greenland: 'https://www.google.com/maps/search/?api=1&query=Greenland+Pure+Veg+Igatpuri',
+      touchwood: 'https://www.google.com/maps/search/?api=1&query=Touchwood+Bliss+Igatpuri'
+    };
+
+    const points = {
+      surat: { name: 'Surat', lat: 21.1702, lng: 72.8311, note: 'City-centre anchor; actual pickup point will vary.', map: mapUrls.surat },
+      navsari: { name: 'Navsari / Chikhli corridor', lat: 20.9467, lng: 72.9520, note: 'Schematic route node, not a planned stop.' },
+      valsad: { name: 'Valsad NH48 stop zone', lat: 20.5992, lng: 72.9342, note: 'Flexible clean food, fuel and washroom stop.', map: mapUrls.valsad, event: 'nh48-stop' },
+      dharampur: { name: 'Dharampur', lat: 20.5386, lng: 73.1754, note: 'Schematic route corridor.' },
+      jawhar: { name: 'Jawhar', lat: 19.9127, lng: 73.2267, note: 'Schematic route corridor.' },
+      jawharpoint: { name: 'Jawhar · Hanuman Point area', lat: 19.9235, lng: 73.2343, note: 'Approximate Jawhar-centre coordinate used only for schematic context; Google Maps opens the exact Hanuman Point search.', map: mapUrls.jawharpoint, event: 'jawhar-pause' },
+      mokhada: { name: 'Mokhada', lat: 19.9345, lng: 73.3403, note: 'Schematic route corridor.' },
+      villa: { name: 'Oriana Palms', lat: 19.7030178, lng: 73.4947574, note: 'Exact dossier coordinate · Villa No. 3, Gat 389/B, Plot 29, Vihigaon/Shahapur.', map: mapUrls.villa, event: 'villa-arrive', anchor: true },
+      camel: { name: 'Camel Valley', lat: 19.7167, lng: 73.5667, note: 'Approximate researched coordinate · 20–30 min from villa.', map: mapUrls.camel, event: 'camel' },
+      ghatandevi: { name: 'Ghatandevi', lat: 19.6984, lng: 73.5247, note: 'Approximate public-map position; use the live Maps pin.', map: mapUrls.ghatandevi, event: 'ghatandevi' },
+      vallonne: { name: 'Vallonné', lat: 19.773387, lng: 73.619412, note: 'Approximate public listing coordinate; official address is Gat 504, Kavnai.', map: mapUrls.vallonne, event: 'vallonne' },
+      grover: { name: 'Grover Zampa', lat: 19.738, lng: 73.610, note: 'Approximate placement from Sanjegaon address; navigate using official Maps result.', map: mapUrls.grover, event: 'grover' },
+      baithak: { name: 'Baithak / Manas', lat: 19.69839, lng: 73.52906, note: 'Approximate OSM coordinate · about 5 km from villa.', map: mapUrls.baithak, event: 'baithak' },
+      newbombay: { name: 'New Bombay Hotel', lat: 19.6944, lng: 73.5632, note: 'Schematic placement at Igatpuri railway station; the restaurant is directly opposite/near the station. Use the live Maps result.', map: mapUrls.newbombay, event: 'newbombay' },
+      cafefusion: { name: 'Café Fusion / Manas', lat: 19.69839, lng: 73.52906, note: 'Approximate Manas resort coordinate; confirm outside-guest dining before going.', map: mapUrls.cafefusion },
+      ashoka: { name: 'Ashoka Waterfall', lat: 19.681, lng: 73.475, note: 'Approximate local placement; closure status must be confirmed.', map: mapUrls.ashoka, event: 'ashoka' },
+      sula: { name: 'Sula Vineyards', lat: 20.0047, lng: 73.6870, note: 'Researched coordinate · distant Gangapur cluster.', map: mapUrls.sula, event: 'sula' },
+      york: { name: 'York Winery', lat: 20.01188, lng: 73.67343, note: 'Researched coordinate · about 1.5 km from Sula.', map: mapUrls.york, event: 'york' }
+    };
+
+    const fixedDays = {
+      1: {
+        label: 'Thursday · Arrival', date: '20 August', title: 'Drive once. Unpack slowly.', drive: '≈5 h 15–6 h', villa: '≈6–7 h', distance: '≈245–250 km', note: 'No booking immediately after the drive.',
+        events: [
+          { id:'depart-surat', start:'06:45–07:15', duration:'Departure window', title:'Leave Surat with a full tank', category:'Drive', color:'var(--rain)', why:'A calm start protects the check-in afternoon even if NH48 or the hills slow down.', chips:['Full tank','FASTag ready'], details:'Keep the arrival flexible. Do not attach a winery booking or waterfall stop to this leg.', mapPoint:'surat' },
+          { id:'nh48-stop', start:'09:10–09:50', duration:'30–40 min', title:'Breakfast + washroom near Valsad / Chikhli', category:'Food', color:'var(--amber)', why:'Use a large branded NH48 facility while toilets, fuel and choice are still predictable.', chips:['Clean stop','Optional top-up'], details:'Select the exact outlet live. Food Hills and Grand Parivaar are on the wrong side of the villa for this arrival route.', mapPoint:'valsad' },
+          { id:'hill-drive', start:'09:50–13:15', duration:'3 h–3 h 30', title:'Dharampur → Jawhar → Mokhada → Vihigaon', category:'Drive', color:'var(--rain)', why:'The final rural/ghat corridor is slower than the nominal four-lane ETA.', chips:['45–60 min margin','Rain pace'], details:'Expect narrow or intermediate-width sections, low visibility and local traffic. Stop only where safe.', mapPoint:'jawhar' },
+          { id:'villa-arrive', start:'13:15–14:15', duration:'Arrival window', title:'Check in at Oriana Palms', category:'Villa', color:'var(--moss)', why:'The property—pool, mountain view and monsoon atmosphere—is a primary trip experience.', chips:['Exact pin','Freshen up'], details:'Confirm the property’s exact check-in and meal arrangement. A slightly early arrival is a bonus, not a schedule dependency.', mapPoint:'villa', link:mapUrls.villa },
+          { id:'arrival-lunch', start:'14:15–15:00', duration:'45 min', title:'Late lunch at the villa', category:'Food', color:'var(--amber)', why:'Avoid another drive immediately after a long monsoon approach.', chips:['Pre-arrange meal','Veg / non-veg'], details:'StayVista lists optional prepared meals. Confirm portions and dietary needs before departure.' },
+          { id:'villa-afternoon', start:'15:00–18:30', duration:'3 h 30', title:'Pool, naps, games and rain views', category:'Villa', color:'var(--moss)', why:'This is the trip—not dead time between attractions.', chips:['Protected free time','No compulsory stop'], details:'If weather is poor, nothing breaks. Keep shoes and towels ready for wet outdoor areas.' },
+          { id:'sunset-tea', start:'18:30–19:10', duration:'40 min', title:'Tea at the villa · sunset window', category:'Villa', color:'var(--moss)', why:'Sunset is around 19:01; cloud gaps may still produce a strong mountain view.', chips:['Sunset ≈19:01','Weather dependent'], details:'Do not chase a separate sunset point after the drive. The villa has the safer, higher-value view.' },
+          { id:'dinner-thu', start:'20:15 onward', duration:'Unhurried', title:'Villa dinner + early night', category:'Food', color:'var(--amber)', why:'Friday works better when the group starts rested.', chips:['Stay in','No driving'], details:'Baithak is the close fallback only if the group does not want villa food.' }
+        ]
+      },
+      3: {
+        label: 'Saturday · Return', date: '22 August', title: 'Use the villa, then head home.', drive: '≈5 h 15–6 h', villa: '≈3 h', distance: '≈245–250 km', note: 'Carry a larger return buffer for rain and NH48.',
+        events: [
+          { id:'breakfast-sat', start:'08:00–09:00', duration:'1 h', title:'Slow breakfast at the villa', category:'Villa', color:'var(--moss)', why:'No need to manufacture a sightseeing morning before checkout.', chips:['Easy start','Substantial meal'], details:'Eat enough to delay the next full meal until the NH48 stop.' },
+          { id:'villa-pack', start:'09:00–11:00', duration:'2 h', title:'Final villa time + pack', category:'Villa', color:'var(--moss)', why:'Pool or terrace time is more reliable than a rushed wet attraction.', chips:['Dry clothes','Room check'], details:'Keep one rain-ready change accessible for the drive.' },
+          { id:'checkout', start:'11:00–11:30', duration:'30 min', title:'Checkout and depart Vihigaon', category:'Drive', color:'var(--rain)', why:'A pre-noon start still leaves a comfortable Surat arrival window.', chips:['Live route check','Share ETA'], details:'Confirm the direct Jawhar/Mokhada corridor before leaving. Use the Nashik/Ghoti alternative only if live navigation indicates a material closure.', mapPoint:'villa' },
+          { id:'return-stop', start:'14:15–15:00', duration:'45 min', title:'Lunch + washroom on the Valsad/NH48 side', category:'Food', color:'var(--amber)', why:'This is the reliable facility zone after the rural hills.', chips:['Fuel if needed','Driver reset'], details:'Keep the exact stop flexible to traffic and appetite.', mapPoint:'valsad' },
+          { id:'surat-return', start:'17:15–18:30', duration:'Arrival window', title:'Arrive back in Surat', category:'Drive', color:'var(--rain)', why:'The wide window absorbs ordinary monsoon delays without making the day feel late.', chips:['Trip complete','6 h+ possible in heavy rain'], details:'Do not promise a precise arrival to others until you rejoin NH48.', mapPoint:'surat' }
+        ]
+      }
+    };
+
+    const modeData = {
+      relaxed: {
+        label:'Villa-first relaxed', metrics:[['≈550–600 km','Total distance'],['≈11–12 h','Total driving'],['≈18 h','Protected villa/free time'],['1','Major outing']],
+        glance:['Road + check-in + empty evening','One winery, long villa morning and evening','Breakfast, pack and direct return'],
+        logic:'The relaxed plan makes Vallonné or Grover the only substantial excursion and keeps most of Friday at the property.',
+        day2: { label:'Friday · Main day', date:'21 August', title:'One excellent outing. Nothing else.', drive:'≈1 h 45–2 h 15', villa:'≈8–9 h', distance:'≈70–90 km local', note:'Uses a 14:00 Vallonné session by default.',
+          events:[
+            { id:'breakfast-fri', start:'08:00–09:00', duration:'1 h', title:'Slow breakfast at the villa', category:'Villa', color:'var(--moss)', why:'No alarm-driven sightseeing.', chips:['Weather scan','Call winery'], details:'Confirm the session and the final rural approach before leaving.' },
+            { id:'villa-morning', start:'09:00–11:00', duration:'2 h', title:'Pool, terrace, games or reading', category:'Villa', color:'var(--moss)', why:'This mode deliberately spends the best unhurried hours at the property.', chips:['Protected time','No errands'], details:'If rain intensifies, the plan remains intact.' },
+            { id:'vallonne', start:'11:00–12:15', duration:'Drive + buffer', title:'Drive to Vallonné', category:'Drive', color:'var(--rain)', why:'Leave a real buffer for the rougher final approach.', chips:['Estimated 50–65 min','Reserve'], details:'Navigate to the official Maps pin; coordinates in public indexes are approximate.', mapPoint:'vallonne', link:mapUrls.vallonne },
+            { id:'yelloh', start:'12:15–13:45', duration:'1 h 30', title:'Leisurely lunch at Yelloh', category:'Food', color:'var(--amber)', why:'The lake/vineyard setting is the reason Vallonné beats a generic restaurant stop.', chips:['Destination meal','Confirm veg menu'], details:'Recurring praise: ambience, pairing and attentive staff. Recurring dislike: expensive portions and insects outdoors.' },
+            { id:'vallonne-tour', start:'14:00–15:00', duration:'45–60 min', title:'Wine appreciation + cellar', category:'Winery', color:'var(--wine)', why:'Five-wine tasting and intimate estate atmosphere without a Nashik day trip.', chips:['≈₹600–700 pp','Driver abstains'], details:'Published sessions vary by booking source; the official page historically lists 12:00, 14:00 and 16:00, except Thursday/dry days.' },
+            { id:'villa-return-fri', start:'15:00–16:15', duration:'Return window', title:'Return to Oriana Palms', category:'Drive', color:'var(--rain)', why:'Back before the evening so the villa still feels like the centre of the trip.', chips:['Rain buffer','No extra stop'], details:'Do not add Bhavali or Tringalwadi on the way back.' , mapPoint:'villa'},
+            { id:'villa-evening-fri', start:'16:15–19:15', duration:'3 h', title:'Villa evening + sunset window', category:'Villa', color:'var(--moss)', why:'Sunset is around 19:00; stay put rather than driving wet roads at dusk.', chips:['Sunset ≈19:00','Freshen up'], details:'This block expands if the winery finishes early.' },
+            { id:'dinner-fri', start:'20:15 onward', duration:'Unhurried', title:'Dinner at the villa', category:'Food', color:'var(--amber)', why:'The relaxed mode ends without another transfer.', chips:['Stay in','Games / music'], details:'Baithak can be toggled as the close alternative.' }
+          ] }
+      },
+      balanced: {
+        label:'Balanced · recommended', metrics:[['≈600–650 km','Total distance'],['≈12–13 h','Total driving'],['≈15–16 h','Protected villa/free time'],['2','Standout experiences']],
+        glance:['Road + check-in + relaxed villa evening','Camel + Ghatandevi + Vallonné + villa','Slow checkout + direct return'],
+        logic:'The balanced plan uses the clearest morning weather window for two short ghat stops, then returns to the villa by mid-afternoon.',
+        day2: { label:'Friday · Main day', date:'21 August', title:'Scenery early. Winery at noon. Villa by tea.', drive:'≈2 h 30–3 h', villa:'≈6–7 h', distance:'≈90–120 km local', note:'If rain is heavy, drop both morning stops—not the afternoon villa block.',
+          events:[
+            { id:'breakfast-fri', start:'07:30–08:30', duration:'1 h', title:'Breakfast + visibility check', category:'Villa', color:'var(--moss)', why:'Camel Valley only earns the stop when cloud lifts enough to reveal it.', chips:['Look outside first','Confirm winery'], details:'If fog is total or rain is strong, remain at the villa until the winery departure.' },
+            { id:'camel', start:'08:45–09:25', duration:'20–40 min', title:'Camel Valley · opportunistic stop', category:'Nature', color:'var(--rain)', why:'High scenery-to-time ratio and easy roadside access.', chips:['Free','4.4 · ~2,087'], details:'Love: cliffs, waterfalls and mist. Dislike: fogged-out views, litter, monkeys, crowds and slippery/unfenced edges.', mapPoint:'camel', link:mapUrls.camel, fallback:'Skip entirely in downpour or zero visibility.' },
+            { id:'ghatandevi', start:'09:35–10:10', duration:'25–35 min', title:'Ghatandevi Temple', category:'Temple', color:'var(--amber)', why:'A calm, family-friendly stop that naturally pairs with Camel Valley.', chips:['Free','Open ≈06:00–18:00'], details:'The scenic setting matters more than elaborate temple architecture. Parking is generally easier than at informal viewpoints.', mapPoint:'ghatandevi', link:mapUrls.ghatandevi },
+            { id:'vallonne', start:'10:10–11:35', duration:'Drive + buffer', title:'Drive to Vallonné', category:'Drive', color:'var(--rain)', why:'The buffer absorbs local-road uncertainty and a rougher final approach.', chips:['Estimated','Arrive early'], details:'Use the official Maps pin rather than copied coordinates.', mapPoint:'vallonne', link:mapUrls.vallonne },
+            { id:'vallonne-tour', start:'12:00–13:00', duration:'45–60 min', title:'Wine appreciation + cellar', category:'Winery', color:'var(--wine)', why:'This is the best nearby signature experience for the villa’s geography.', chips:['≈₹600–700 pp','Reserve'], details:'Recent social evidence corroborates an active cellar/tasting/lake-facing experience. Official contact controls the actual slot and price.' },
+            { id:'yelloh', start:'13:00–14:30', duration:'1 h 30', title:'Lunch at Yelloh', category:'Food', color:'var(--amber)', why:'Scenery, food and wine stay in one place—no extra transfer.', chips:['Pumpkin chips noted','Veg available'], details:'Confirm the current menu; official pages show menu changes over time.' },
+            { id:'villa-return-fri', start:'14:30–15:40', duration:'Return window', title:'Return to Oriana Palms', category:'Drive', color:'var(--rain)', why:'The schedule protects a long, uninterrupted villa afternoon and evening.', chips:['No waterfall detour','Rain buffer'], details:'A late tour or meal should replace a stop, never compress the villa block.', mapPoint:'villa' },
+            { id:'villa-evening-fri', start:'15:40–19:20', duration:'3 h 40', title:'Villa time, tea and sunset', category:'Villa', color:'var(--moss)', why:'The best balance point of the trip.', chips:['Sunset ≈19:00','Pool / games'], details:'Use this time for rest, showers and the paid-for property experience.' },
+            { id:'dinner-fri', start:'20:15 onward', duration:'Unhurried', title:'Dinner at the villa', category:'Food', color:'var(--amber)', why:'No more road time unless the group actively chooses Baithak.', chips:['Default: stay in'], details:'Toggle Baithak only if villa food is not arranged.' }
+          ] }
+      },
+      explore: {
+        label:'Explore more', metrics:[['≈650–725 km','Total distance'],['≈14–15 h','Total driving'],['≈11–12 h','Protected villa/free time'],['2 wineries','Friday focus']],
+        glance:['Road + check-in + villa evening','Sula + York as one wine-country day','Slow checkout + direct return'],
+        logic:'Explore mode spends Friday in the Gangapur wine cluster. It is the only mode where Sula makes geographic sense; Trimbakeshwar still stays out.',
+        day2: { label:'Friday · Main day', date:'21 August', title:'A deliberate Nashik wine-country day.', drive:'≈3 h–3 h 40', villa:'≈3–4 h', distance:'≈150–190 km local', note:'Leave York before dusk unless the sober driver accepts a wet after-dark return.',
+          events:[
+            { id:'breakfast-fri', start:'07:45–08:35', duration:'50 min', title:'Breakfast at the villa', category:'Villa', color:'var(--moss)', why:'This is a longer road day; start fed and organised.', chips:['Driver confirmed','Pre-check traffic'], details:'Keep one non-drinking driver for the entire outing.' },
+            { id:'sula-drive', start:'08:45–10:35', duration:'1 h 30–1 h 50', title:'Drive to Sula, Gangapur', category:'Drive', color:'var(--rain)', why:'The route is the cost of choosing the flagship experience.', chips:['Urban + monsoon buffer','No extra detours'], details:'Approximate 39 km straight-line distance understates the road trip; plan 1 h 15–1 h 40 or more.', mapPoint:'sula', link:mapUrls.sula },
+            { id:'sula', start:'10:35–12:45', duration:'2 h+', title:'Sula entry, tour and tasting', category:'Winery', color:'var(--wine)', why:'Scale, polished visitor infrastructure and the classic name recognition.', chips:['Weekday entry ≈₹600','Tour/tasting extra'], details:'Love: vineyard view and atmosphere. Dislike: commercial feel, cost and crowding. Walk-ins are generally accepted, but sessions are first-come-first-served.', mapPoint:'sula', link:mapUrls.sula },
+            { id:'sula-lunch', start:'12:45–14:10', duration:'1 h 25', title:'Lunch at the Sula estate', category:'Food', color:'var(--amber)', why:'Avoid another city transfer for lunch.', chips:['Reserve if possible','Budget extra'], details:'Keep timing flexible around the actual tour queue.' },
+            { id:'york', start:'14:20–16:30', duration:'2 h 10', title:'York terrace, tasting and fresh pizza', category:'Winery', color:'var(--wine)', why:'York adds the quieter backwater view and pizza experience that Sula alone lacks.', chips:['≈1.5 km from Sula','Tasting ≈₹250–500'], details:'Frequently mentioned veg options include Margherita pizza, paneer tikka and mushroom risotto. Direct confirmation remains wise.', mapPoint:'york', link:mapUrls.york },
+            { id:'villa-return-fri', start:'16:30–18:25', duration:'1 h 30–1 h 55', title:'Return to Oriana Palms before dark', category:'Drive', color:'var(--rain)', why:'The default rejects a wet after-dark drive just to force a York sunset.', chips:['Sunset ≈19:00','Leave if traffic builds'], details:'If the group stays for sunset, accept later arrival and a higher fatigue/safety cost.', mapPoint:'villa' },
+            { id:'villa-evening-fri', start:'18:25–20:00', duration:'1 h 35', title:'Freshen up + villa evening', category:'Villa', color:'var(--moss)', why:'Even explore mode preserves a quiet landing.', chips:['No more stops','Light dinner'], details:'The day is already full; do not add Trimbakeshwar or a waterfall.' },
+            { id:'dinner-fri', start:'20:15 onward', duration:'Easy', title:'Simple villa dinner', category:'Food', color:'var(--amber)', why:'End the longest day without another transfer.', chips:['Low effort'], details:'Baithak is disabled by default in this mode because it adds unnecessary driving.' }
+          ] }
+      }
+    };
+
+    const places = [
+      { id:'villa', name:'Oriana Palms', category:'Villa', status:'must', brief:'The trip’s main experience, not just accommodation.', rating:'Property-specific live score not used', reviews:'', drive:'Base', duration:'As much as possible', cost:'Already paid', hours:'Confirm check-in/out', love:'Mountain-facing setting, private pool, indoor games and a seasonal stream/view.', dislike:'Interior road conditions and weather can affect access.', rain:'Best rain-proof anchor; supervise wet pool/deck surfaces.', verdict:'Protect long blocks here.', map:mapUrls.villa, source:'https://www.stayvista.com/villa/oriana-palms' },
+      { id:'vallonne', name:'Vallonné Vineyards', category:'Winery', status:'must', brief:'Best overall winery for this exact villa.', rating:'≈4.4 Google / 4.5 TA', reviews:'≈831 / 176', drive:'Plan ≈50–65 min', duration:'2.5–3.5 h with lunch', cost:'≈₹600–700 tasting; food extra', hours:'Sessions reported 12:00 / 14:00 / 16:00; no Thursday tours', love:'Lake/mountain view, intimate scale, Riesling, dessert wine and attentive tasting.', dislike:'Rough final approach, expensive portions, insects outdoors.', rain:'Good all-weather core; drive slowly on the final approach.', verdict:'Reserve Friday. Driver abstains.', map:mapUrls.vallonne, source:'https://www.vallonnevineyards.com/', social:'https://instastatistics.com/explorehistoricplaces/DakCyWfDShA' },
+      { id:'grover', name:'Grover Zampa · Nashik Valley', category:'Winery', status:'must', brief:'Best backup—and best for serious tour value.', rating:'Strong public sentiment', reviews:'Exact pool varies', drive:'Near-Igatpuri wine cluster', duration:'1.5–2 h + lunch', cost:'₹400 visit · ₹500 / ₹650 tasting tiers', hours:'10:30 · 14:30 · 16:00 official sessions', love:'Structured winemaking explanation, barrel room and value.', dislike:'Less destination-dining romance than Vallonné; slot data can conflict elsewhere.', rain:'Robust indoor experience; rural approach still needs caution.', verdict:'Choose over Vallonné for education/value.', map:mapUrls.grover, source:'https://www.groverzampa.in/winery-tours' },
+      { id:'camel', name:'Camel Valley Viewpoint', category:'Nature', status:'must', brief:'A 20–40 minute weather-window stop.', rating:'≈4.4', reviews:'≈2,087', drive:'≈20–30 min', duration:'20–40 min', cost:'Free', hours:'Daylight; no formal last entry', love:'Dramatic cliffs, seasonal falls, mist and easy roadside access.', dislike:'Fog can erase the view; litter, monkeys, crowds and unfenced edges.', rain:'Only in light rain / clear break. Avoid downpour.', verdict:'Opportunistic must-do, never a day anchor.', map:mapUrls.camel },
+      { id:'ghatandevi', name:'Ghatandevi Temple', category:'Temple', status:'optional', brief:'Peaceful companion stop to Camel Valley.', rating:'≈4.5', reviews:'≈959–1,173 snapshots', drive:'Same ghat cluster', duration:'20–40 min', cost:'Free', hours:'Published ≈06:00–18:00', love:'Calm atmosphere, scenery and relatively easy parking.', dislike:'Not an elaborate standalone attraction.', rain:'Works in light rain; use grippy footwear.', verdict:'Nice if already at Camel Valley.', map:mapUrls.ghatandevi },
+      { id:'bhatsa', name:'Bhatsa River Valley Viewpoint', category:'Nature', status:'optional', brief:'The one meaningful scenery omission found in the final audit.', rating:'Official-tourism featured; rating not used as decision metric', reviews:'Large public-map footprint', drive:'Same Igatpuri ghat cluster; about 1 km from Camel Valley in current travel references', duration:'15–30 min', cost:'Free / no formal gate found', hours:'Daylight; roadside viewpoint', love:'Broad Western Ghats valley, monsoon waterfalls and very low time cost when paired with Camel.', dislike:'Roadside pull-off rather than a managed attraction; fog can erase the view and stopping safely matters more than the photo.', rain:'Excellent in a visibility break; skip in downpour, poor visibility or unsafe roadside conditions.', verdict:'Nice if Camel Valley is already working. Do not create a separate outing.', map:mapUrls.bhatsa, source:'https://maharashtratourism.gov.in/nature/igatpuri/' },
+      { id:'dhammagiri', name:'Dhamma Giri · Vipassana International Academy', category:'Culture', status:'optional', brief:'A legitimate Igatpuri institution, but not a casual photo-stop attraction.', rating:'Not a meaningful metric', reviews:'', drive:'Igatpuri town cluster', duration:'45–60 min', cost:'No sightseeing fee published', hours:'Official visiting hours 10:00–17:00', love:'Serene setting, major Vipassana centre and strong cultural significance.', dislike:'Active meditation centre with course operations; the group must respect silence, visitor rules and restricted areas.', rain:'Mostly a calm indoor/covered cultural fallback, subject to visitor access.', verdict:'Optional only if the group is genuinely interested; never squeeze it between tasting and sightseeing.', map:mapUrls.dhammagiri, source:'https://giri.vridhamma.org/how-to-reach' },
+      { id:'baithak', name:'Baithak at Manas', category:'Food', status:'optional', brief:'Best very-close restaurant fallback.', rating:'Property-level aggregates vary', reviews:'TA restaurant pool small', drive:'≈5 km from villa', duration:'60–90 min', cost:'₹₹', hours:'Call before going', love:'Convenience, group suitability, food variety and strong veg options.', dislike:'Resort-level ratings blend multiple facilities; some maintenance complaints.', rain:'Easy fallback compared with town café hunting.', verdict:'Use when villa dinner is not arranged.', map:mapUrls.baithak },
+      { id:'newbombay', name:'New Bombay Hotel · Igatpuri', category:'Food', status:'optional', brief:'Best researched local-food sidecar near the Friday ghat cluster.', rating:'≈3.9 snapshots', reviews:'≈90+ visible in one current index', drive:'Igatpuri station side; ~local ghat cluster', duration:'35–50 min', cost:'₹', hours:'≈08:00–21:30/22:00; listing conflict', love:'Misal pav, vada/rassa, kanda bhaji, jalebi, chai and old-school simplicity. Recent rainy-evening review praised crisp snacks and hot tea.', dislike:'Basic, not a scenic café; rating pool is modest and some aggregators conflict.', rain:'Good covered local-food stop; station-area traffic/parking can be untidy.', verdict:'Optional Friday bite; replace a scenery stop rather than extending the day.', map:mapUrls.newbombay, source:'https://wanderlog.com/place/details/3308732/new-bombay-hotel' },
+      { id:'ashwin', name:'Hotel Ashwin · Pure Veg & Jain', category:'Food', status:'optional', brief:'Strong practical pure-veg fallback in Igatpuri town.', rating:'≈4.8 one current restaurant index', reviews:'≈2.7k index votes; hotel review pools are separate', drive:'Igatpuri town / station side', duration:'45–75 min', cost:'₹₹', hours:'Check live; current listings run late', love:'Officially 100% vegetarian/Jain, broad Indian menu and easy mixed-age practicality.', dislike:'More functional than destination-worthy; some ratings blend hotel and dining impressions.', rain:'Good indoor fallback.', verdict:'Use when strict veg logistics matter; do not drive past a good villa meal just to reach it.', map:mapUrls.ashwin, source:'https://www.hotelashwin.com/dining/' },
+      { id:'greenland', name:'Greenland Pure Veg Family Restaurant', category:'Food', status:'optional', brief:'High-volume family pure-veg backup with recent 2026 review activity.', rating:'≈4.8 one current local index', reviews:'≈4.3k local ratings; Tripadvisor review pool is much smaller', drive:'Igatpuri town / highway side', duration:'45–75 min', cost:'₹₹', hours:'Current listings report service into late evening; verify live', love:'Fresh vegetarian food, family practicality and strong local listing volume.', dislike:'Platform pools disagree substantially, so confidence in the headline rating is lower than the raw number suggests.', rain:'Straightforward indoor fallback.', verdict:'Backup, not a destination meal.', map:mapUrls.greenland, source:'https://www.tripadvisor.com/Restaurant_Review-g1156428-d11871203-Reviews-Greenland_Pure_Veg_Family_Restaurant-Igatpuri_Nashik_District_Maharashtra.html' },
+      { id:'touchwood', name:'Roots Café · Touchwood Bliss', category:'Food', status:'optional', brief:'Nature-integrated pure-veg café candidate on Bhavali Dam Road.', rating:'Venue markets strong property-level review volume', reviews:'Property/café pools are not cleanly separable', drive:'Bhavali Dam Road; use only when that side already fits', duration:'60–90 min', cost:'₹₹–₹₹', hours:'Confirm day-visitor access and current café hours', love:'Green retreat setting and a café concept built around relaxed, nature-linked dining.', dislike:'Outside-guest/day-use access is not sufficiently clear to make it a default plan; property marketing is stronger than independent café-specific evidence.', rain:'Potentially pleasant wet-weather sit-down if access is confirmed.', verdict:'Interesting café backup, not a reason to drive toward Bhavali on its own.', map:mapUrls.touchwood, source:'https://www.touchwoodbliss.com/roots-cafe.php' },
+      { id:'cafefusion', name:'Café Fusion · Manas Lifestyle', category:'Food', status:'optional', brief:'Closest researched café-style chill option with a resort setting.', rating:'Manas ≈4.5 TA property snapshot', reviews:'≈700+ property reviews', drive:'≈5 km from villa', duration:'45–90 min', cost:'₹₹–₹₹₹', hours:'Restaurant/resort listings conflict; call first', love:'Bright space, monsoon ambience, family seating and the ability to combine coffee/meal without a long transfer.', dislike:'Property-level reviews blend restaurants; external guest access and exact hours need direct confirmation.', rain:'One of the easiest wet-weather fallbacks near the villa.', verdict:'Use only when the group wants to step out; villa time still wins by default.', map:mapUrls.cafefusion, source:'https://manaslifestyleresort.in/dining/', social:'https://www.instagram.com/manaslifestyleresortigatpuri/' },
+      { id:'sadhana', name:'Sadhana Chulivarchi Misal · Nashik', category:'Food', status:'optional', brief:'Heritage chulha misal; destination-worthy only if Nashik is already the day.', rating:'Strong large-volume public sentiment', reviews:'Large multi-platform pool', drive:'Nashik / Gangapur-Satpur side', duration:'60–90 min', cost:'Misal ≈₹120 + extras', hours:'08:00–15:00 current listing', love:'Wood-fired preparation, village-style setting, family activities and a strong local identity.', dislike:'Weekend crowding is repeatedly noted; it is too far to justify as a standalone villa detour.', rain:'Mostly workable; outdoor elements lose value in heavy rain.', verdict:'Explore-mode breakfast, not a Balanced-mode add-on.', map:mapUrls.sadhana, source:'https://www.sadhanamisal.com/', social:'https://www.instagram.com/sadhanamisal/' },
+      { id:'grapeembassy', name:'Grape Embassy & Zatka Misal · Nashik', category:'Food', status:'optional', brief:'The prettiest researched misal experience: dine under live grape vines.', rating:'≈4.4', reviews:'≈14.3k current index', drive:'Nashik / College-Gangapur side', duration:'60–90 min', cost:'≈₹1–200 pp core dishes', hours:'Current listing ≈08:30–15:30; official site conflicts', love:'Grape-roof ambience, misal, jaggery jalebi, batata wada and relaxed family vibe.', dislike:'Long-weekend crowd/token waits and a recent washroom-hygiene complaint; official hours conflict with current listings.', rain:'Covered/open-air character remains pleasant in moderate rain; avoid relying on outdoor activities in downpour.', verdict:'Excellent Explore-mode brunch; do not make a separate 3-hour round-trip for it.', map:mapUrls.grapeembassy, source:'https://grapeembassy.com/', social:'https://www.instagram.com/grape_embassy/' },
+      { id:'lavitis', name:'La Vitis · Hydroponic Farm Bistro', category:'Food', status:'optional', brief:'The strongest researched beautiful-café option in Nashik: a calm green hydroponic-farm setting with pizzas, salads and proper coffee.', rating:'≈4.6 current local index', reviews:'≈136 local ratings; Tripadvisor pool still very small', drive:'Gangapur Road / Ganga Wadi, Nashik · pair with Nashik Explore cluster', duration:'60–90 min', cost:'≈₹400 per order / ₹₹', hours:'Official dine-in menu: daily 11:00–22:30', love:'Green indoor-farm aesthetic, farm-to-table positioning, handcrafted coffee and pizzas; useful long rain-friendly sit-down.', dislike:'Not worth a dedicated villa round-trip; social/Tripadvisor review pools are still comparatively small, so ambience evidence is stronger than consensus-on-food evidence.', rain:'Very good indoor/covered Nashik fallback.', verdict:'Choose this over La Barista when ambience and a longer café sit matter; use only when already committing to Nashik.', map:mapUrls.lavitis, source:'https://www.lavitis.in/' },
+      { id:'labarista', name:'La Barista · Gangapur Road', category:'Food', status:'optional', brief:'Coffee-first Nashik stop with a stronger recent coffee signal than generic café lists.', rating:'≈4.8 one current local index / platform pools smaller', reviews:'Small-to-moderate', drive:'Gangapur Road, Nashik', duration:'30–60 min', cost:'₹–₹₹', hours:'Listings conflict; safest after 10:00/11:00', love:'Recent reviewers specifically praise coffee variety and quality.', dislike:'Parking can be awkward; hours differ between platforms and it is not worth a dedicated drive from the villa.', rain:'Indoor urban fallback; road/parking friction remains.', verdict:'Coffee sidecar only when already in Nashik.', map:mapUrls.labarista, source:'https://linktr.ee/La_Barista' },
+      { id:'jawharpoint', name:'Hanuman Point · Jawhar', category:'Nature', status:'optional', brief:'A genuinely route-aligned 30–40 minute monsoon pause on Thursday.', rating:'≈4.4 current local index', reviews:'≈992 one current index', drive:'On the Surat–Jawhar–Mokhada planning corridor', duration:'30–45 min', cost:'Free / no formal tariff found', hours:'Daylight', love:'Valley panorama, easy private-vehicle access and monsoon greenery; government tourism also lists it as a scenic Jawhar point.', dislike:'Do not turn it into a Jawhar sightseeing circuit; fog can erase the view and exact access conditions vary.', rain:'Best in light rain/mist; skip in heavy rain or poor visibility.', verdict:'Best optional road-trip add-on when a 5:00 AM departure creates slack.', map:mapUrls.jawharpoint, source:'https://palghar.gov.in/en/tourist-place/hanuman-point/' },
+      { id:'tringalwadi', name:'Tringalwadi Fort', category:'Nature', status:'optional', brief:'Good trek, poor fit unless the group actively wants it.', rating:'≈4.6', reviews:'≈540', drive:'≈25–40 min to approach', duration:'2–3 h all-in', cost:'Free / informal access', hours:'Daylight only', love:'Fort views, Jain caves and manageable scale in fair conditions.', dislike:'Wet rock-cut steps, weak network, little food/water and misleading “quick trek” claims.', rain:'Only in light rain with fit participants and grip shoes.', verdict:'Replace a major block; do not add casually.', map:mapUrls.tringalwadi },
+      { id:'ashoka', name:'Vihigaon / Ashoka Waterfall', category:'Nature', status:'skip', brief:'Very close, but not currently dependable.', rating:'≈4.4', reviews:'≈3,174', drive:'3.9 km', duration:'45–90 min', cost:'No reliable formal tariff', hours:'Status can change daily', love:'Strong monsoon flow and green approach.', dislike:'Slippery access, minimal facilities and unofficial fee complaints.', rain:'Highest visual payoff and highest access risk.', verdict:'Skip unless the host confirms reopening that morning.', map:mapUrls.ashoka, social:'https://www.youtube.com/watch?v=YReOA9mj3CM' },
+      { id:'sula', name:'Sula Vineyards', category:'Winery', status:'optional', brief:'Excellent, but geographically expensive from this villa.', rating:'≈4.0', reviews:'≈25,000', drive:'≈1 h 15–1 h 40 each way', duration:'3–4 h onsite', cost:'Weekday entry ≈₹600; tours/tastings extra', hours:'Estate roughly 10:30–22:30', love:'Scale, polished experience, views and frequent sessions.', dislike:'Commercial feel, expense and crowding.', rain:'Operationally robust; road time is the problem.', verdict:'Use only in Explore mode, paired with York.', map:mapUrls.sula, source:'https://sulavineyards.com/visit-us.php' },
+      { id:'york', name:'York Winery', category:'Winery', status:'optional', brief:'Best fresh-pizza + quieter terrace complement to Sula.', rating:'Strong visitor sentiment', reviews:'Pool varies', drive:'≈1.5 km from Sula', duration:'1.5–2.5 h', cost:'Tasting ≈₹250–500; food extra', hours:'Reported ≈11:00–18:30 weekdays', love:'Gangapur backwater view, calmer terrace and pizza.', dislike:'Current operating detail is less cleanly documented than Sula.', rain:'Terrace value depends on visibility; indoor tasting remains usable.', verdict:'Pair with Sula; do not drive out for York alone.', map:mapUrls.york },
+      { id:'trimbak', name:'Trimbakeshwar Temple', category:'Temple', status:'skip', brief:'Wrong time-cost for a relaxed two-night villa trip.', rating:'Sacred-site rating not decision metric', reviews:'', drive:'Plan ≈1.5 h each way', duration:'5–7 h door-to-door', cost:'Official passes vary; avoid agents', hours:'Normal darshan ≈05:30–21:00', love:'Major Jyotirlinga significance.', dislike:'Shravan crowds, remote parking/shuttles, road works and queue uncertainty.', rain:'Pre-dawn wet-road strategy is not recommended.', verdict:'Skip unless darshan is a central trip purpose.', map:mapUrls.trimbak, source:'https://trimbakeshwartrust.com/index.php' },
+      { id:'bhavali', name:'Bhavali Dam', category:'Nature', status:'skip', brief:'Beautiful current flow, poor current risk trade-off.', rating:'≈4.4', reviews:'≈827', drive:'≈35–50 min', duration:'45–90 min', cost:'Free / informal', hours:'Access/control can change', love:'Overflowing monsoon scenery and viral views.', dislike:'Rough/narrow approach, roadside parking, weak facilities and fresh tourist-safety concerns.', rain:'High-flow conditions raise risk and crowd pressure.', verdict:'Skip this trip.', map:mapUrls.bhavali, source:'https://www.freepressjournal.in/pune/bhavali-dam-assault-new-video-shows-attacker-clinging-to-moving-car-during-tourist-family-attack-in-igatpuri-watch-video' },
+      { id:'foodhills', name:'Food Hills', category:'Food', status:'optional', brief:'The best functional pit stop—when already east.', rating:'≈4.4', reviews:'≈4,068', drive:'Ghoti side; not arrival-route logic', duration:'20–45 min', cost:'Outlet-dependent', hours:'Check live', love:'Parking, predictable brands and generally clean washrooms.', dislike:'Not local food; one monsoon review noted dark areas during a power cut.', rain:'Useful covered logistics stop.', verdict:'Coffee/toilet stop, not sightseeing.', map:mapUrls.foodhills },
+      { id:'grand', name:'Hotel Grand Parivaar', category:'Food', status:'optional', brief:'Strong pure-veg fallback on the Ghoti side.', rating:'≈4.8 aggregate', reviews:'≈5,762 votes, partly property-level', drive:'Only when already east', duration:'60–90 min', cost:'₹₹', hours:'Check live', love:'Punjabi, Indian, Chinese and South Indian variety; family practicality.', dislike:'Exact restaurant-only rating confidence is lower.', rain:'Easy indoor fallback.', verdict:'Use for strict-veg logistics, not a dedicated drive.', map:mapUrls.grand },
+      { id:'spicedella', name:'Spicedella Pure Veg', category:'Food', status:'skip', brief:'Not strong enough to plan around.', rating:'≈3.9', reviews:'≈883', drive:'Highway-side', duration:'60 min', cost:'₹₹', hours:'Reported ≈07:00–23:00', love:'Some praise for soup, kaju-matar, portions, parking and cleanliness.', dislike:'Recent complaints about service, order errors, price and billing friction.', rain:'Accessible, but better options exist.', verdict:'Use only if immediately convenient.', map:mapUrls.spicedella }
+    ];
+
+    const checklistItems = [
+      ['winery','Winery slot confirmed','Session, price, dry-day status, lunch table and vegetarian choices.'],
+      ['driver','Sober driver assigned','The return driver does not join alcohol tastings.'],
+      ['weather','IMD / district warning checked','Recheck on Wednesday night and each morning.'],
+      ['road','Jawhar–Mokhada route checked','Ask the villa host and compare with live navigation.'],
+      ['ashoka','Ashoka status checked with host','Only relevant if you enabled the conditional stop.'],
+      ['fuel','Fuel + FASTag ready','Start full; optional top-up near Valsad.'],
+      ['offline','Offline map + villa pin saved','Network may weaken on rural approaches.'],
+      ['gear','Rain gear + grip footwear packed','Umbrellas, quick-dry layer, spare socks, waterproof phone pouch.'],
+      ['meals','Villa meals arranged','Arrival lunch, Thursday dinner, Friday dinner and breakfast expectations.']
+    ];
+
+    const sources = [
+      ['Exact villa / navigation','Google Maps short link supplied for Oriana Palms',mapUrls.villa],
+      ['Villa details','StayVista official property page','https://www.stayvista.com/villa/oriana-palms'],
+      ['Vallonné official','Estate, restaurant and experience overview','https://www.vallonnevineyards.com/'],
+      ['Vallonné contact','Reservation phone, email and address','https://www.vallonnevineyards.com/contact-vallonne-vineyards-nashik-wine/'],
+      ['Grover official tours','Current session structure, prices and phone','https://www.groverzampa.in/winery-tours'],
+      ['Sula official visitor page','Current entry, tours and estate information','https://sulavineyards.com/visit-us.php'],
+      ['Ashoka recent condition','10 Aug 2026 visitor video reporting closure/top view only','https://www.youtube.com/watch?v=YReOA9mj3CM'],
+      ['Bhavali safety report','Recent tourist-family assault and arrests','https://www.freepressjournal.in/pune/bhavali-dam-assault-new-video-shows-attacker-clinging-to-moving-car-during-tourist-family-attack-in-igatpuri-watch-video'],
+      ['Trimbakeshwar official trust','Darshan programme and official notices','https://trimbakeshwartrust.com/index.php'],
+      ['Vallonné social evidence','Indexed recent Instagram post / reel evidence','https://instastatistics.com/explorehistoricplaces/DakCyWfDShA'],
+      ['New Bombay Hotel · recent reviews','Current Igatpuri local-food review trail','https://wanderlog.com/place/details/3308732/new-bombay-hotel'],
+      ['Sadhana Misal · official','Current menu, price and address','https://www.sadhanamisal.com/'],
+      ['Sadhana · Instagram','Official account used alongside recent indexed creator evidence','https://www.instagram.com/sadhanamisal/'],
+      ['Grape Embassy · official','Grape-roof misal experience and menu','https://grapeembassy.com/'],
+      ['Grape Embassy · Instagram','Official social account','https://www.instagram.com/grape_embassy/'],
+      ['Manas dining','Café Fusion + Baithak official dining descriptions','https://manaslifestyleresort.in/dining/'],
+      ['Manas · Instagram','Official resort account','https://www.instagram.com/manaslifestyleresortigatpuri/'],
+      ['La Vitis · official','Hydroponic farm bistro, current dine-in menu, address and phone','https://www.lavitis.in/'],
+      ['La Vitis · current local listing','Current rating/ambience signal; local coverage credits venue social imagery','https://www.justdial.com/Nashik/La-Vitis-Makhmalabad/0253PX253-X253-250224224418-C8X2_BZDET'],
+      ['La Barista · official links','Current Gangapur Road café links','https://linktr.ee/La_Barista'],
+      ['Jawhar / Hanuman Point','District tourism source for the route-aligned viewpoint','https://palghar.gov.in/en/tourist-place/hanuman-point/'],
+      ['Igatpuri local cuisine','Incredible India regional food list: misal, kothimbir wadi, vada pav, thecha and more','https://www.incredibleindia.gov.in/en/maharashtra/igatpuri'],
+      ['Maharashtra Tourism · Igatpuri','Government tourism coverage for Bhatsa River Valley, Camel Valley and regional attractions','https://maharashtratourism.gov.in/nature/igatpuri/'],
+      ['Dhamma Giri · official','Official visitor hours, location and contact information','https://giri.vridhamma.org/how-to-reach'],
+      ['Hotel Ashwin · official dining','100% pure-veg/Jain positioning and restaurant information','https://www.hotelashwin.com/dining/'],
+      ['Greenland Pure Veg · recent reviews','2026 Tripadvisor activity and restaurant profile','https://www.tripadvisor.com/Restaurant_Review-g1156428-d11871203-Reviews-Greenland_Pure_Veg_Family_Restaurant-Igatpuri_Nashik_District_Maharashtra.html'],
+      ['Roots Café · Touchwood Bliss','Official nature-integrated café concept and contact details','https://www.touchwoodbliss.com/roots-cafe.php']
+    ];
+
+    const strongSources = [
+      ['Maharashtra Tourism','Current government destination coverage for Igatpuri, Bhatsa, Camel and regional nature.','https://maharashtratourism.gov.in/nature/igatpuri/','Government'],
+      ['StayVista · Oriana Palms','First-party property facts for the trip anchor.','https://www.stayvista.com/villa/oriana-palms','First-party'],
+      ['Vallonné Vineyards','First-party estate and experience information for the recommended Friday winery.','https://www.vallonnevineyards.com/','First-party'],
+      ['Grover Zampa tours','Official session structure, tasting tiers and contact details.','https://www.groverzampa.in/winery-tours','First-party'],
+      ['Sula visitor information','Official estate entry and visitor experience information for the Explore-mode alternative.','https://sulavineyards.com/visit-us.php','First-party'],
+      ['Dhamma Giri','Official visiting hours and contact details for the optional cultural stop.','https://giri.vridhamma.org/how-to-reach','First-party']
+    ];
+
+    const state = {
+      mode: localStorage.getItem('tripMode') || 'balanced',
+      day: Number(localStorage.getItem('tripDay')) || 1,
+      mapDay: localStorage.getItem('tripMapDay') || 'all',
+      grover: localStorage.getItem('tripGrover') === 'true',
+      baithak: localStorage.getItem('tripBaithak') === 'true',
+      ashoka: localStorage.getItem('tripAshoka') === 'true',
+      localBite: localStorage.getItem('tripLocalBite') === 'true',
+      thuDeparture: localStorage.getItem('tripThuDeparture') || '05:00',
+      friStart: localStorage.getItem('tripFriStart') || '07:30',
+      satDeparture: localStorage.getItem('tripSatDeparture') || '11:00',
+      roadStop: localStorage.getItem('tripRoadStop') || 'none',
+      durationDeltas: (() => { try { return JSON.parse(localStorage.getItem('tripDurationDeltas') || '{}'); } catch { return {}; } })(),
+      filter: 'all'
+    };
+
+    function iconForCategory(category) {
+      return ({Drive:'i-car', Villa:'i-home', Food:'i-food', Nature:'i-tree', Winery:'i-wine', Temple:'i-temple'})[category] || 'i-info';
+    }
+
+    function getDay(day) {
+      if (day === 2) return structuredClone(modeData[state.mode].day2);
+      return structuredClone(fixedDays[day]);
+    }
+
+    function parseClock(value, fallback) {
+      const m = /^(\d{2}):(\d{2})$/.exec(value || '');
+      if (!m) return fallback;
+      const h = Number(m[1]), min = Number(m[2]);
+      if (h > 23 || min > 59) return fallback;
+      return h * 60 + min;
+    }
+
+    function clock12(total) {
+      total = ((Math.round(total) % 1440) + 1440) % 1440;
+      const h = Math.floor(total / 60), min = total % 60;
+      const ap = h >= 12 ? 'PM' : 'AM';
+      const hh = h % 12 || 12;
+      return `${hh}:${String(min).padStart(2,'0')} ${ap}`;
+    }
+
+    function clockRange(a,b) { return `${clock12(a)}–${clock12(b)}`; }
+    function hoursMinutes(mins) {
+      mins = Math.max(0, Math.round(mins));
+      const h = Math.floor(mins/60), m = mins%60;
+      return h ? `${h} h${m ? ` ${m} min` : ''}` : `${m} min`;
+    }
+
+    // User-controlled dwell time. Deltas are stored instead of absolute durations so
+    // the same preference survives mode changes without fighting each mode's base plan.
+    const durationRules = {
+      'nh48-stop':      { step:15, minDelta:-10, maxDelta:30, best:'35–55 min · breakfast, clean washroom and driver reset before the rural corridor.' },
+      'breakfast-fri':  { step:15, minDelta:-15, maxDelta:30, best:'45–60 min · finish early enough to preserve the clearer morning visibility window.' },
+      'camel':          { step:15, minDelta:-15, maxDelta:15, best:'20–35 min · the view matters more than staying longer; leave if fog closes in.' },
+      'ghatandevi':     { step:10, minDelta:-10, maxDelta:20, best:'20–35 min · a short calm stop paired with Camel Valley, not a long temple visit.' },
+      'newbombay':      { step:10, minDelta:-10, maxDelta:20, best:'30–45 min · hot misal/vada-rassa, bhaji and chai; keep it a local bite, not a food crawl.' },
+      'vallonne-tour':  { step:15, minDelta:0, maxDelta:30, best:'60–90 min total · keep the booked tasting start fixed, then allow cellar/bottle-browse time if the estate permits.' },
+      'yelloh':         { step:15, minDelta:-30, maxDelta:60, best:'90–120 min · this is the place to linger: vineyard/lake setting, lunch and a slower reset.' },
+      'grover-lunch':   { step:15, minDelta:-15, maxDelta:30, best:'60–90 min · only when lunch is pre-booked; the winery tour itself remains a fixed operational anchor.' },
+      'sula':           { step:30, minDelta:-30, maxDelta:60, best:'2–3 h · enough for the estate, tasting/tour and unhurried photos without consuming the whole day.' },
+      'sula-lunch':     { step:15, minDelta:-20, maxDelta:40, best:'75–120 min · eat properly before deciding whether York still deserves the extra transfer.' },
+      'york':           { step:30, minDelta:-30, maxDelta:30, best:'1.5–2.5 h · pizza + quieter terrace when visibility is good; shorten it first if the return is sliding late.' },
+      'breakfast-sat':  { step:15, minDelta:-15, maxDelta:30, best:'45–75 min · substantial breakfast so the next proper meal can wait until the highway stop.' },
+      'ashoka':         { step:10, minDelta:-15, maxDelta:15, best:'45–70 min maximum · only if the host confirms reopening and access is safe that morning.' },
+      'return-stop':    { step:15, minDelta:-15, maxDelta:30, best:'30–60 min · lunch, washroom and a real driver reset before the final NH48 leg.' }
+    };
+
+    const fixedScheduleAnchors = new Set(['vallonne-tour','grover']);
+    const scheduleAbsorbers = new Set(['early-buffer','villa-afternoon','villa-morning','villa-morning-grover','villa-evening-fri','villa-pack']);
+
+    function minutesFrom12(h, m, ap) {
+      h = Number(h) % 12; m = Number(m);
+      return h * 60 + m + (/PM/i.test(ap) ? 720 : 0);
+    }
+
+    function parseRangeLabel(label) {
+      const match = /^(ETA\s+)?(\d{1,2}):(\d{2})\s*(AM|PM)\s*[–-]\s*(\d{1,2}):(\d{2})\s*(AM|PM)$/i.exec((label || '').trim());
+      if (!match) return null;
+      let start = minutesFrom12(match[2], match[3], match[4]);
+      let end = minutesFrom12(match[5], match[6], match[7]);
+      if (end < start) end += 1440;
+      return { start, end, eta: Boolean(match[1]) };
+    }
+
+    function durationDelta(id) {
+      const n = Number(state.durationDeltas[id] || 0);
+      return Number.isFinite(n) ? n : 0;
+    }
+
+    function persistDurationDeltas() {
+      localStorage.setItem('tripDurationDeltas', JSON.stringify(state.durationDeltas));
+    }
+
+    function applyUserDurations(day) {
+      let offset = 0;
+      let lastEnd = null;
+      const conflicts = [];
+      let customized = 0;
+
+      day.events.forEach(event => {
+        if (!event) return;
+        const range = parseRangeLabel(event.start);
+        if (!range) return;
+        const baseDuration = range.end - range.start;
+        const rule = durationRules[event.id];
+        const requested = rule ? Math.max(rule.minDelta, Math.min(rule.maxDelta, durationDelta(event.id))) : 0;
+        if (rule && requested !== 0) customized += 1;
+
+        if (fixedScheduleAnchors.has(event.id)) {
+          if (lastEnd !== null && lastEnd > range.start) {
+            const over = Math.round(lastEnd - range.start);
+            event.scheduleWarning = `Your earlier choices run ${over} min into this fixed booking anchor. Keep the booking time and shorten/drop an earlier flexible stop, or deliberately accept the conflict.`;
+            event.scheduleWarningLevel = 'danger';
+            conflicts.push(event.scheduleWarning);
+          }
+          const chosen = Math.max(10, baseDuration + requested);
+          event.start = clockRange(range.start, range.start + chosen);
+          if (rule) {
+            event.duration = hoursMinutes(chosen);
+            event.durationControl = { base:baseDuration, chosen, delta:requested, rule };
+          }
+          offset = chosen - baseDuration;
+          lastEnd = range.start + chosen;
+          return;
+        }
+
+        if (scheduleAbsorbers.has(event.id)) {
+          const shiftedStart = range.start + offset;
+          if (shiftedStart >= range.end) {
+            event.start = clockRange(range.end, range.end);
+            event.duration = 'No protected time left';
+            event.scheduleWarning = 'Your earlier choices consumed this protected villa/free-time block. The planner is showing that trade-off rather than hiding it.';
+            event.scheduleWarningLevel = 'danger';
+            conflicts.push(event.scheduleWarning);
+          } else {
+            event.start = clockRange(shiftedStart, range.end);
+            event.duration = hoursMinutes(range.end - shiftedStart);
+          }
+          offset = 0;
+          lastEnd = range.end;
+          return;
+        }
+
+        const chosen = Math.max(10, baseDuration + requested);
+        const shiftedStart = range.start + offset;
+        event.start = (range.eta ? 'ETA ' : '') + clockRange(shiftedStart, shiftedStart + chosen);
+        if (rule) {
+          event.duration = hoursMinutes(chosen);
+          event.durationControl = { base:baseDuration, chosen, delta:requested, rule };
+        }
+        offset += chosen - baseDuration;
+        lastEnd = shiftedStart + chosen;
+      });
+
+      day.customizedStops = customized;
+      day.scheduleConflicts = conflicts;
+      return day;
+    }
+
+    function renderDurationControl(event) {
+      const c = event.durationControl;
+      if (!c) return '';
+      const atMin = c.delta <= c.rule.minDelta;
+      const atMax = c.delta >= c.rule.maxDelta;
+      const choice = c.delta === 0 ? 'Recommended' : c.delta > 0 ? `+${c.delta} min` : `${c.delta} min`;
+      return `<div class="duration-control" data-duration-id="${event.id}">
+        <div class="duration-control-head">
+          <div><span class="duration-label">Time in your control</span><strong class="duration-value">${hoursMinutes(c.chosen)}</strong></div>
+          <div class="duration-stepper" aria-label="Adjust time at ${event.title}">
+            <button type="button" data-duration-action="minus" aria-label="Spend less time at ${event.title}" ${atMin?'disabled':''}>−</button>
+            <span>${choice}</span>
+            <button type="button" data-duration-action="plus" aria-label="Spend more time at ${event.title}" ${atMax?'disabled':''}>+</button>
+          </div>
+        </div>
+        <p class="duration-best"><b>Best:</b> ${c.rule.best}</p>
+        <button class="duration-reset" type="button" data-duration-action="reset" ${c.delta===0?'hidden':''}>Use recommended duration</button>
+      </div>`;
+    }
+
+    function localBiteEvent(startMin, endMin) {
+      return { id:'newbombay', start:clockRange(startMin,endMin), duration:hoursMinutes(endMin-startMin), title:'New Bombay Hotel · local Igatpuri bite', category:'Food', color:'var(--amber)', why:'This is the strongest researched local-food stop near the Friday ghat cluster, so it replaces—not extends—a flexible attraction.', chips:['Misal / vada rassa','Kanda bhaji + chai'], details:'Simple station-side place. Recent reviews still praise hot rainy-day snacks; try malai barfi if available. Hours/listings conflict slightly, so confirm if timing is tight.', mapPoint:'newbombay', link:mapUrls.newbombay };
+    }
+
+    function applyThursdayClock(day) {
+      const dep = parseClock(state.thuDeparture, 300);
+      const slow = state.roadStop === 'slowbreakfast';
+      const jawhar = state.roadStop === 'jawhar';
+      const breakfastStart = dep + 125;
+      const breakfastEnd = breakfastStart + (slow ? 65 : 40);
+      const extra = jawhar ? 35 : slow ? 25 : 0;
+      const arriveA = dep + 330 + extra;
+      const arriveB = dep + 365 + extra;
+      const events = [];
+
+      events.push({ ...day.events.find(e=>e.id==='depart-surat'), start:clock12(dep), duration:'Selected departure', why:'This is now your clock anchor. Every flexible Thursday estimate below cascades from it.' });
+      events.push({ ...day.events.find(e=>e.id==='nh48-stop'), start:clockRange(breakfastStart,breakfastEnd), duration:slow?'1 h 05':'40 min' });
+      if (jawhar) {
+        const jawharStart = dep + 250;
+        const jawharEnd = jawharStart + 35;
+        const firstDrive = structuredClone(day.events.find(e=>e.id==='hill-drive'));
+        firstDrive.start = clockRange(breakfastEnd,jawharStart);
+        firstDrive.duration = hoursMinutes(jawharStart-breakfastEnd);
+        firstDrive.title = 'Dharampur → Jawhar · rain-paced drive';
+        firstDrive.details = 'The plotted corridor is planning context only. Keep the Hanuman Point stop contingent on visibility and safe parking.';
+        events.push(firstDrive);
+        events.push({ id:'jawhar-pause', start:clockRange(jawharStart,jawharEnd), duration:'35 min', title:'Jawhar · Hanuman Point scenic pause', category:'Nature', color:'var(--rain)', why:'It lies on the planning corridor, so a short valley-view stop uses the early start without turning Thursday into a sightseeing day.', chips:['Optional','Monsoon view','Skip in fog/downpour'], details:'Government tourism lists Hanuman Point as a Jawhar scenic viewpoint. The app map uses an approximate Jawhar-centre coordinate; Google Maps opens the exact place search.', mapPoint:'jawharpoint', link:mapUrls.jawharpoint, fallback:'If rain is strong or the view is fully fogged in, keep driving and recover the 35 minutes.' });
+        events.push({ id:'hill-drive-final', start:clockRange(jawharEnd,arriveA), duration:`≈${hoursMinutes(arriveA-jawharEnd)} + arrival margin`, title:'Jawhar → Mokhada → Vihigaon', category:'Drive', color:'var(--rain)', why:'Finish the rural corridor before fatigue builds.', chips:['Rain pace','No more stops'], details:'Use live navigation for closures, road works and surface conditions.', mapPoint:'jawhar' });
+      } else {
+        const hill = structuredClone(day.events.find(e=>e.id==='hill-drive'));
+        hill.start = clockRange(breakfastEnd,arriveA);
+        hill.duration = `≈${hoursMinutes(arriveA-breakfastEnd)} + arrival margin`;
+        events.push(hill);
+      }
+
+      const arrival = structuredClone(day.events.find(e=>e.id==='villa-arrive'));
+      arrival.start = `ETA ${clockRange(arriveA,arriveB)}`;
+      arrival.duration = 'Estimated arrival-area window';
+      arrival.why = 'A 5:00 AM-style start creates breathing room, but the ETA is not permission for early villa access.';
+      arrival.details = 'Confirm the host’s actual check-in time. If the villa is not ready, use the buffer below rather than waiting on a wet roadside.';
+      events.push(arrival);
+
+      const bufferEnd = 795; // 13:15 planning handoff; not claimed check-in time
+      if (arriveB < bufferEnd - 20) {
+        events.push({ id:'early-buffer', start:clockRange(arriveB,bufferEnd), duration:hoursMinutes(bufferEnd-arriveB), title:'Early-arrival buffer · host decides', category:'Food', color:'var(--amber)', why:'Leaving Surat early is useful, but early access to a paid stay must be confirmed rather than assumed.', chips:['If villa ready → skip this','Café Fusion / early lunch fallback'], details:'First choice: ask the host for early access. If unavailable, a calm coffee/meal at Manas is preferable to adding a waterfall or long trek.', mapPoint:'cafefusion', link:mapUrls.cafefusion });
+      }
+      const lunchStart = Math.max(bufferEnd, arriveB + 20);
+      const lunch = structuredClone(day.events.find(e=>e.id==='arrival-lunch'));
+      lunch.start = clockRange(lunchStart,lunchStart+45);
+      events.push(lunch);
+      const villaStart = lunchStart + 45;
+      if (villaStart < 1100) {
+        const villa = structuredClone(day.events.find(e=>e.id==='villa-afternoon'));
+        villa.start = clockRange(villaStart,1110);
+        villa.duration = hoursMinutes(1110-villaStart);
+        events.push(villa);
+      }
+      events.push(...day.events.filter(e=>['sunset-tea','dinner-thu'].includes(e.id)));
+      day.events = events;
+      day.title = dep <= 330 ? 'Start early. Arrive with breathing room.' : 'Drive once. Unpack slowly.';
+      day.note = `Selected Surat departure: ${clock12(dep)}. Expected arrival area ${clockRange(arriveA,arriveB)}; host-confirmed check-in remains the constraint.`;
+      day.villa = arriveB <= 720 ? '≈7–8 h potential' : arriveB <= 840 ? '≈6–7 h' : '≈4–6 h';
+      return day;
+    }
+
+    function applyBalancedVallonneClock(day, start) {
+      const breakfastEnd = start + 60;
+      if (start > 510) {
+        const events = [];
+        events.push({ ...day.events.find(e=>e.id==='breakfast-fri'), start:clockRange(start,breakfastEnd), duration:'1 h' });
+        let cursor = breakfastEnd + 10;
+        if (state.localBite && start <= 540) {
+          events.push(localBiteEvent(cursor,cursor+40)); cursor += 50;
+        }
+        if (cursor < 660) events.push({ id:'villa-morning-late', start:clockRange(cursor,660), duration:hoursMinutes(660-cursor), title:'Villa morning · late-start buffer', category:'Villa', color:'var(--moss)', why:'A later start should remove attractions, not turn the winery transfer into a race.', chips:['Protected time'], details:'Use this for coffee, pool time or getting ready.' });
+        events.push({ ...day.events.find(e=>e.id==='vallonne'), start:'11:00 AM–12:15 PM', duration:'Drive + buffer' });
+        events.push({ ...day.events.find(e=>e.id==='yelloh'), start:'12:15 PM–1:45 PM', duration:'1 h 30' });
+        events.push({ ...day.events.find(e=>e.id==='vallonne-tour'), start:'2:00 PM–3:00 PM', duration:'45–60 min', chips:['Backup slot · confirm','≈₹600–700 pp'] });
+        events.push({ ...day.events.find(e=>e.id==='villa-return-fri'), start:'3:00 PM–4:15 PM', duration:'Return window' });
+        events.push({ ...day.events.find(e=>e.id==='villa-evening-fri'), start:'4:15 PM–7:20 PM', duration:'3 h 05' });
+        events.push(day.events.find(e=>e.id==='dinner-fri'));
+        day.events=events;
+        day.title='Late-start version: lunch first, 2 PM tasting.';
+        day.note='This assumes Vallonné can confirm the later session. If 14:00 is unavailable, move Friday earlier rather than compressing the drive.';
+        day.villa='≈5–6 h';
+        return day;
+      }
+
+      const driveStart = 610; // 10:10 fixed for noon tasting buffer
+      const available = driveStart - breakfastEnd;
+      const fixed = day.events.filter(e=>['vallonne','vallonne-tour','yelloh','villa-return-fri','villa-evening-fri','dinner-fri'].includes(e.id));
+      const events=[{...day.events.find(e=>e.id==='breakfast-fri'), start:clockRange(start,breakfastEnd), duration:'1 h'}];
+      let cursor=breakfastEnd+10;
+      if (state.localBite) {
+        if (available >= 100) {
+          const camelEnd=cursor+30;
+          events.push({...day.events.find(e=>e.id==='camel'),start:clockRange(cursor,camelEnd),duration:'30 min'});
+          cursor=camelEnd+10;
+          events.push(localBiteEvent(cursor,cursor+40));
+        } else if (available >= 55) {
+          events.push(localBiteEvent(cursor,cursor+40));
+        } else {
+          events.push({id:'local-bite-conflict',start:'Not scheduled',duration:'Timing conflict',title:'Local bite dropped automatically',category:'Food',color:'var(--amber)',why:'The selected Friday start leaves too little safe buffer before the winery drive.',chips:['Move start earlier to restore'],details:'The planner protects the winery arrival and villa return instead of pretending everything still fits.'});
+        }
+      } else if (available >= 90) {
+        const camelEnd=cursor+35;
+        events.push({...day.events.find(e=>e.id==='camel'),start:clockRange(cursor,camelEnd),duration:'35 min'});
+        cursor=camelEnd+10;
+        events.push({...day.events.find(e=>e.id==='ghatandevi'),start:clockRange(cursor,cursor+25),duration:'25 min'});
+      } else if (available >= 45) {
+        events.push({...day.events.find(e=>e.id==='camel'),start:clockRange(cursor,cursor+30),duration:'30 min'});
+      } else if (available > 15) {
+        events.push({id:'villa-buffer-fri',start:clockRange(breakfastEnd,driveStart-10),duration:hoursMinutes(driveStart-10-breakfastEnd),title:'Stay at the villa until winery departure',category:'Villa',color:'var(--moss)',why:'There is not enough buffer for a worthwhile ghat stop.',chips:['No rush'],details:'Use the time to get ready and leave dry.'});
+      }
+      fixed.forEach(e=>events.push(e));
+      day.events=events;
+      day.note = state.localBite ? 'Local food replaces flexible sightseeing; the noon tasting and afternoon villa block remain protected.' : day.note;
+      return day;
+    }
+
+    function applyRelaxedFridayClock(day, start) {
+      const breakfastEnd=start+60;
+      const events=[{...day.events.find(e=>e.id==='breakfast-fri'),start:clockRange(start,breakfastEnd),duration:'1 h'}];
+      let cursor=breakfastEnd;
+      if (state.localBite && !state.grover) {
+        const biteStart=Math.max(cursor+20,570), biteEnd= Math.max(cursor+60,610);
+        if (biteEnd <= 650) {
+          if (biteStart>cursor) events.push({...day.events.find(e=>e.id==='villa-morning'),start:clockRange(cursor,biteStart),duration:hoursMinutes(biteStart-cursor)});
+          events.push(localBiteEvent(biteStart,biteEnd));
+          cursor=biteEnd+15;
+        }
+      }
+      const driveStart=660;
+      if (cursor < driveStart) events.push({...day.events.find(e=>e.id==='villa-morning'),start:clockRange(cursor,driveStart),duration:hoursMinutes(driveStart-cursor)});
+      events.push(...day.events.filter(e=>!['breakfast-fri','villa-morning'].includes(e.id)));
+      day.events=events;
+      return day;
+    }
+
+    function applyGroverFridayClock(day, start) {
+      if (start > 510) {
+        const breakfastEnd=start+60;
+        day.events=[
+          {...day.events.find(e=>e.id==='breakfast-fri'),start:clockRange(start,breakfastEnd),duration:'1 h'},
+          {id:'villa-morning-grover',start:clockRange(breakfastEnd,750),duration:hoursMinutes(750-breakfastEnd),title:'Villa morning + early lunch',category:'Villa',color:'var(--moss)',why:'A late start is compatible with Grover only by switching to the afternoon official session.',chips:['Confirm 14:30 slot'],details:'Eat before leaving unless lunch is separately reserved.'},
+          {...day.events.find(e=>e.id==='grover-drive'),start:'12:45 PM–2:15 PM',duration:'Drive + buffer'},
+          {...day.events.find(e=>e.id==='grover'),start:'2:30 PM–4:30 PM',duration:'1.5–2 h',chips:['14:30 slot · confirm','₹400 / ₹500 / ₹650']},
+          {...day.events.find(e=>e.id==='villa-return-fri'),start:'4:30 PM–5:45 PM',duration:'Return window'},
+          {...day.events.find(e=>e.id==='villa-evening-fri'),start:'5:45 PM–7:20 PM',duration:'1 h 35'},
+          day.events.find(e=>e.id==='dinner-fri')
+        ];
+        day.title='Late-start Grover version · use the 2:30 PM session.';
+        day.note='The planner switches away from the 10:30 slot when your chosen start is too late. Confirm the 14:30 session before relying on this.';
+        day.villa='≈5–6 h';
+        return day;
+      }
+      const breakfast=day.events.find(e=>e.id==='breakfast-fri');
+      const dur=45;
+      breakfast.start=clockRange(start,start+dur); breakfast.duration='45 min';
+      const preDrive=565; // 09:25
+      const available=preDrive-(start+dur);
+      const keep=[];
+      keep.push(breakfast);
+      if (state.mode==='balanced' && available>=65) {
+        let c=start+dur+10;
+        keep.push({...day.events.find(e=>e.id==='camel'),start:clockRange(c,c+30),duration:'30 min'}); c+=40;
+        if (preDrive-c>=20) keep.push({...day.events.find(e=>e.id==='ghatandevi'),start:clockRange(c,c+20),duration:'20 min'});
+      } else if (state.mode==='balanced' && available>=35) {
+        let c=start+dur+10; keep.push({...day.events.find(e=>e.id==='camel'),start:clockRange(c,c+25),duration:'25 min'});
+      }
+      keep.push(...day.events.filter(e=>!['breakfast-fri','camel','ghatandevi'].includes(e.id)));
+      day.events=keep;
+      return day;
+    }
+
+    function applyExploreFridayClock(day, start) {
+      const late = start > 510;
+      const breakfastEnd=start+50;
+      let t=start+60;
+      const events=[];
+      events.push({...day.events.find(e=>e.id==='breakfast-fri'),start:clockRange(start,breakfastEnd),duration:'50 min'});
+      events.push({...day.events.find(e=>e.id==='sula-drive'),start:clockRange(t,t+110),duration:'1 h 30–1 h 50'}); t+=110;
+      events.push({...day.events.find(e=>e.id==='sula'),start:clockRange(t,t+130),duration:'2 h 10'}); t+=130;
+      events.push({...day.events.find(e=>e.id==='sula-lunch'),start:clockRange(t,t+80),duration:'1 h 20'}); t+=90;
+      if (!late) {
+        events.push({...day.events.find(e=>e.id==='york'),start:clockRange(t,t+125),duration:'≈2 h'}); t+=125;
+        events.push({...day.events.find(e=>e.id==='villa-return-fri'),start:clockRange(t,t+115),duration:'1 h 30–1 h 55'}); t+=115;
+      } else {
+        events.push({...day.events.find(e=>e.id==='villa-return-fri'),start:clockRange(t,t+115),duration:'1 h 30–1 h 55',why:'A later start automatically drops York so the wet return does not slide into night.'}); t+=115;
+      }
+      events.push({...day.events.find(e=>e.id==='villa-evening-fri'),start:clockRange(t,Math.max(t+45,1200)),duration:late?'Short reset':'Freshen up + villa evening'});
+      events.push(day.events.find(e=>e.id==='dinner-fri'));
+      day.events=events;
+      if (late) { day.title='Late Explore start: Sula only, York dropped.'; day.note='Starting after 08:30 removes York automatically to protect the return before/around dusk.'; day.drive='≈3 h–3 h 30'; }
+      return day;
+    }
+
+    function applyFridayClock(day) {
+      const start=parseClock(state.friStart,450);
+      if (state.mode==='explore') return applyExploreFridayClock(day,start);
+      if (state.grover) return applyGroverFridayClock(day,start);
+      if (state.mode==='relaxed') return applyRelaxedFridayClock(day,start);
+      return applyBalancedVallonneClock(day,start);
+    }
+
+    function applySaturdayClock(day) {
+      const dep=parseClock(state.satDeparture,660);
+      const events=[];
+      if (state.ashoka) {
+        const breakfastStart=Math.max(420,dep-210);
+        const breakfastEnd=breakfastStart+55;
+        events.push({...day.events.find(e=>e.id==='breakfast-sat'),start:clockRange(breakfastStart,breakfastEnd),duration:'55 min'});
+        events.push({ id:'ashoka', start:clockRange(dep-135,dep-65), duration:'Conditional 60–70 min', title:'Ashoka Waterfall · only if reopened', category:'Nature', color:'var(--rain)', why:'It stays optional and fits before your chosen departure instead of pushing the whole return later.', chips:['Host-confirmed only','No swimming'], details:'Skip for strong flow, closure, poor access, crowds or heavy rain.', mapPoint:'ashoka', link:mapUrls.ashoka, fallback:'If status is unclear, use the time at the villa.' });
+        events.push({...day.events.find(e=>e.id==='villa-pack'),start:clockRange(dep-65,dep),duration:'1 h 05',title:'Final villa time + pack'});
+      } else {
+        const breakfastStart=Math.max(420,dep-180);
+        const breakfastEnd=breakfastStart+60;
+        events.push({...day.events.find(e=>e.id==='breakfast-sat'),start:clockRange(breakfastStart,breakfastEnd),duration:'1 h'});
+        events.push({...day.events.find(e=>e.id==='villa-pack'),start:clockRange(breakfastEnd,dep),duration:hoursMinutes(dep-breakfastEnd)});
+      }
+      const checkout=structuredClone(day.events.find(e=>e.id==='checkout'));
+      checkout.start=clock12(dep); checkout.duration='Wheels rolling'; checkout.title='Depart Vihigaon for Surat';
+      events.push(checkout);
+      const stopA=dep+195, stopB=stopA+45;
+      events.push({...day.events.find(e=>e.id==='return-stop'),start:clockRange(stopA,stopB),duration:'45 min'});
+      events.push({...day.events.find(e=>e.id==='surat-return'),start:`ETA ${clockRange(dep+375,dep+450)}`,duration:'Arrival window'});
+      day.events=events;
+      day.title='Use the villa until your chosen departure.';
+      day.note=`Wheels rolling at ${clock12(dep)} → planning ETA Surat ${clockRange(dep+375,dep+450)} in ordinary monsoon conditions.`;
+      day.villa=dep<=600?'≈2 h':dep<=720?'≈3–4 h':'≈4–5 h';
+      return day;
+    }
+
+    function normalizeStartLabel(label) {
+      if (!label || /AM|PM|Not scheduled/i.test(label)) return label;
+      const eta = /^ETA\s+(\d{1,2}):(\d{2})[–-](\d{1,2}):(\d{2})$/.exec(label);
+      if (eta) return `ETA ${clockRange(Number(eta[1])*60+Number(eta[2]),Number(eta[3])*60+Number(eta[4]))}`;
+      const range = /^(\d{1,2}):(\d{2})[–-](\d{1,2}):(\d{2})$/.exec(label);
+      if (range) return clockRange(Number(range[1])*60+Number(range[2]),Number(range[3])*60+Number(range[4]));
+      const onward = /^(\d{1,2}):(\d{2})\s+onward$/.exec(label);
+      if (onward) return `${clock12(Number(onward[1])*60+Number(onward[2]))} onward`;
+      return label;
+    }
+
+    function normalizeDayTimes(day) {
+      day.events.forEach(e=>{ if(e) e.start=normalizeStartLabel(e.start); });
+      return day;
+    }
+
+    function applyClock(day, dayNumber=state.day) {
+      let out=day;
+      if (dayNumber===1) out=applyThursdayClock(day);
+      else if (dayNumber===2) out=applyFridayClock(day);
+      else if (dayNumber===3) out=applySaturdayClock(day);
+      return normalizeDayTimes(out);
+    }
+
+    function applyOptions(day, dayNumber = state.day) {
+      if (dayNumber !== 2 && !(dayNumber === 3 && state.ashoka)) return day;
+      if (dayNumber === 2) {
+        if (state.mode !== 'explore' && state.grover) day = swapToGrover(day);
+        if (state.baithak && state.mode !== 'explore') {
+          const dinner = day.events.find(e => e.id === 'dinner-fri');
+          if (dinner) Object.assign(dinner, { id:'baithak', title:'Dinner at Baithak, Manas', category:'Food', why:'A close, group-friendly fallback when villa dinner is not arranged.', chips:['≈5 km from villa','Veg strong'], details:'Keep it optional: a wet-night transfer is still a transfer.', mapPoint:'baithak', link:mapUrls.baithak });
+        }
+      }
+      if (dayNumber === 3 && state.ashoka) {
+        day.note = 'Ashoka remains conditional; the selected Saturday departure time is kept fixed.';
+      }
+      return day;
+    }
+
+    function swapToGrover(day) {
+      const commonStart = state.mode === 'relaxed' ? [
+        { id:'breakfast-fri', start:'07:45–08:45', duration:'1 h', title:'Breakfast at the villa', category:'Villa', color:'var(--moss)', why:'A 10:30 Grover slot returns you to the villa early.', chips:['Confirm slot','Driver assigned'], details:'Lunch must be reserved separately.' },
+        { id:'grover-drive', start:'09:00–10:15', duration:'Drive + buffer', title:'Drive to Grover Zampa, Sanjegaon', category:'Drive', color:'var(--rain)', why:'Allow rural-road margin and arrive before the briefing.', chips:['Official Maps pin','Estimated'], details:'Public coordinates are not sufficiently reliable; use the official address and Maps result.', mapPoint:'grover', link:mapUrls.grover },
+        { id:'grover', start:'10:30–12:30', duration:'1.5–2 h', title:'Grover winery, vineyard and tasting', category:'Winery', color:'var(--wine)', why:'The strongest structured tour/value option near the villa.', chips:['₹400 / ₹500 / ₹650','Official tiers'], details:'Photography is allowed during the Nashik winery tour. The driver should choose the ₹400 no-tasting visit.', mapPoint:'grover', link:mapUrls.grover },
+        { id:'grover-lunch', start:'12:30–13:30', duration:'Reserve ahead', title:'Pre-booked lunch at Grover', category:'Food', color:'var(--amber)', why:'Official guidance says lunch requires prior reservation.', chips:['Reservation required','Confirm veg'], details:'Do not assume walk-in lunch.' },
+        { id:'villa-return-fri', start:'13:30–14:40', duration:'Return window', title:'Return to Oriana Palms', category:'Drive', color:'var(--rain)', why:'You regain nearly the entire afternoon at the villa.', chips:['Rain buffer'], details:'No extra sightseeing on the way back.', mapPoint:'villa' },
+        { id:'villa-evening-fri', start:'14:40–19:20', duration:'4 h 40', title:'Long villa afternoon + sunset', category:'Villa', color:'var(--moss)', why:'This is the main benefit of choosing the early Grover session.', chips:['Sunset ≈19:00','Protected time'], details:'Pool, games, naps and tea.' },
+        { id:'dinner-fri', start:'20:15 onward', duration:'Unhurried', title:'Dinner at the villa', category:'Food', color:'var(--amber)', why:'Stay in after the outing.', chips:['Default: villa'], details:'Baithak remains an optional toggle.' }
+      ] : [
+        { id:'breakfast-fri', start:'07:15–08:00', duration:'45 min', title:'Breakfast + weather check', category:'Villa', color:'var(--moss)', why:'An early Grover session keeps the day balanced.', chips:['Confirm 10:30','Driver assigned'], details:'If visibility is poor, skip Camel and go straight to Grover.' },
+        { id:'camel', start:'08:15–08:50', duration:'20–35 min', title:'Camel Valley · only with visibility', category:'Nature', color:'var(--rain)', why:'A quick scenery stop before the structured tour.', chips:['Free','Weather window'], details:'Skip in downpour or total fog.', mapPoint:'camel', link:mapUrls.camel },
+        { id:'ghatandevi', start:'09:00–09:25', duration:'25 min', title:'Ghatandevi Temple', category:'Temple', color:'var(--amber)', why:'Calm, brief and geographically paired with Camel.', chips:['Free','Light-rain friendly'], details:'Leave promptly to protect the winery buffer.', mapPoint:'ghatandevi', link:mapUrls.ghatandevi },
+        { id:'grover-drive', start:'09:25–10:20', duration:'Drive + buffer', title:'Drive to Grover Zampa', category:'Drive', color:'var(--rain)', why:'Arrive before the 10:30 briefing.', chips:['Estimated','Official Maps pin'], details:'Use the official address; the schematic marker is approximate.', mapPoint:'grover', link:mapUrls.grover },
+        { id:'grover', start:'10:30–12:30', duration:'1.5–2 h', title:'Grover winery, vineyard and tasting', category:'Winery', color:'var(--wine)', why:'Deeper process explanation and better published value than the alternatives.', chips:['₹400 / ₹500 / ₹650','Reserve'], details:'The ₹400 option excludes tasting and suits the designated driver.', mapPoint:'grover', link:mapUrls.grover },
+        { id:'grover-lunch', start:'12:30–13:30', duration:'Reserve ahead', title:'Pre-booked lunch at Grover', category:'Food', color:'var(--amber)', why:'Keeps the experience in one place.', chips:['Prior reservation','Confirm menu'], details:'Official guidance explicitly requires lunch reservation.' },
+        { id:'villa-return-fri', start:'13:30–14:40', duration:'Return window', title:'Return to Oriana Palms', category:'Drive', color:'var(--rain)', why:'Back substantially earlier than the Vallonné lunch plan.', chips:['No detours'], details:'Use the reclaimed afternoon at the villa.', mapPoint:'villa' },
+        { id:'villa-evening-fri', start:'14:40–19:20', duration:'4 h 40', title:'Villa afternoon + sunset', category:'Villa', color:'var(--moss)', why:'This version maximises Friday property time.', chips:['Sunset ≈19:00'], details:'Pool, naps, tea and freshen-up.' },
+        { id:'dinner-fri', start:'20:15 onward', duration:'Unhurried', title:'Dinner at the villa', category:'Food', color:'var(--amber)', why:'Stay in unless Baithak is toggled.', chips:['Default: villa'], details:'No further driving is necessary.' }
+      ];
+      day.events = commonStart;
+      day.title = state.mode === 'relaxed' ? 'A proper tour, then almost a full villa day.' : 'Short scenery, structured winery, early return.';
+      day.drive = '≈2–2 h 40';
+      day.villa = state.mode === 'relaxed' ? '≈9 h' : '≈7–8 h';
+      day.distance = '≈80–110 km local';
+      day.note = 'Grover official tours: 10:30, 14:30 and 16:00; lunch needs a reservation.';
+      return day;
+    }
+
+    function renderMetrics() {
+      const mode = modeData[state.mode];
+      $('#heroMetrics').innerHTML = mode.metrics.map(([value,label],i) => `<div class="metric"><span class="value">${value}</span><span class="label">${label}</span><span class="note">${i < 2 ? 'planning estimate' : i === 2 ? 'approx. awake/free blocks' : 'default plan'}</span></div>`).join('');
+      const driving = mode.metrics.find(([,label]) => label === 'Total driving');
+      const villa = mode.metrics.find(([,label]) => label === 'Protected villa/free time');
+      $('#mobileQuick').innerHTML = `<div class="quick-stat"><strong>${driving[0]}</strong><span>total driving</span></div><div class="quick-stat"><strong>${villa[0]}</strong><span>villa / free time</span></div>`;
+      const glance = [...mode.glance];
+      glance[0] = `${clock12(parseClock(state.thuDeparture,300))} · Surat → villa`;
+      glance[2] = `${clock12(parseClock(state.satDeparture,660))} · villa → Surat`;
+      $('#dayGlance').innerHTML = glance.map((text,i) => `<article class="glance-card" style="--day-color:${['var(--rain)','var(--moss)','var(--amber)'][i]}"><div class="glance-top"><div><div class="glance-day">${['Thursday','Friday','Saturday'][i]}</div><div class="glance-date">${['20 Aug','21 Aug','22 Aug'][i]}</div></div><span class="chip">Day ${i+1}</span></div><div class="glance-title">${text}</div><div class="glance-foot"><span class="chip">${i===0?'Surat → Villa':i===1?mode.label:'Villa → Surat'}</span>${i===0&&state.roadStop==='jawhar'?'<span class="chip rain">+ Jawhar pause</span>':''}</div></article>`).join('');
+      $('#logicNote').textContent = mode.logic;
+      renderTimeStatus();
+    }
+
+    function renderTimeline() {
+      const day = applyUserDurations(applyClock(applyOptions(getDay(state.day), state.day), state.day));
+      const customChip = day.customizedStops ? `<span class="chip custom-plan-chip">${day.customizedStops} custom ${day.customizedStops===1?'duration':'durations'}</span>` : '';
+      const conflictChip = day.scheduleConflicts?.length ? `<span class="chip danger">${day.scheduleConflicts.length} timing conflict${day.scheduleConflicts.length===1?'':'s'}</span>` : '';
+      $('#daySummary').innerHTML = `<div><p class="section-kicker">${day.label} · ${day.date}</p><h3>${day.title}</h3><p class="subtle" style="font-size:.78rem">${day.note}</p></div><div class="summary-stats"><span class="chip"><svg class="icon"><use href="#i-car"/></svg>${day.drive}</span><span class="chip moss"><svg class="icon"><use href="#i-home"/></svg>${day.villa}</span><span class="chip">${day.distance}</span>${customChip}${conflictChip}</div>`;
+      $('#timeline').innerHTML = day.events.map(event => {
+        const chips = (event.chips || []).map(c => `<span class="chip">${c}</span>`).join('');
+        const mapAction = event.mapPoint ? `<button class="text-button locate-btn" type="button" data-point="${event.mapPoint}"><svg class="icon"><use href="#i-map"/></svg>Show on map</button>` : '';
+        const mapLink = event.link ? `<a class="link-button" href="${event.link}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg>Google Maps</a>` : '';
+        const durationControl = renderDurationControl(event);
+        const warning = event.scheduleWarning ? `<div class="schedule-warning ${event.scheduleWarningLevel==='danger'?'danger':''}"><strong>Timing check:</strong> ${event.scheduleWarning}</div>` : '';
+        return `<article class="timeline-event" id="event-${event.id}"><div class="event-time">${event.start}<span>${event.duration}</span></div><div class="event-dot" style="--event-color:${event.color}"></div><div class="event-card"><div class="event-top"><div><div class="event-title"><svg class="icon"><use href="#${iconForCategory(event.category)}"/></svg> ${event.title}</div><p class="event-why"><strong>Why:</strong> ${event.why}</p></div><span class="chip ${event.category==='Winery'?'wine':event.category==='Villa'?'moss':event.category==='Nature'?'rain':''}">${event.category}</span></div><div class="event-meta">${chips}</div>${durationControl}${warning}<div class="event-details"><div>${event.details}</div>${event.fallback?`<div><strong>Rain fallback:</strong> ${event.fallback}</div>`:''}</div><div class="event-actions">${mapAction}${mapLink}</div></div></article>`;
+      }).join('');
+      $$('.locate-btn').forEach(btn => btn.addEventListener('click', () => { state.mapDay = String(state.day); renderMap(); document.querySelector('#map').scrollIntoView({behavior:'smooth'}); setTimeout(()=>selectMapPoint(btn.dataset.point),450); }));
+      $$('.duration-control button').forEach(btn => btn.addEventListener('click', () => {
+        const control = btn.closest('.duration-control');
+        const id = control?.dataset.durationId;
+        const rule = durationRules[id];
+        if (!id || !rule) return;
+        const action = btn.dataset.durationAction;
+        if (action === 'reset') delete state.durationDeltas[id];
+        else {
+          const direction = action === 'plus' ? 1 : -1;
+          const next = Math.max(rule.minDelta, Math.min(rule.maxDelta, durationDelta(id) + direction * rule.step));
+          if (next === 0) delete state.durationDeltas[id]; else state.durationDeltas[id] = next;
+        }
+        persistDurationDeltas();
+        renderTimeline();
+        renderTimeStatus();
+      }));
+    }
+
+    function renderPlaces() {
+      $('#placeGrid').innerHTML = places.map(p => {
+        const statusLabel = p.status === 'must' ? 'Must do' : p.status === 'optional' ? 'Optional' : 'Skip';
+        const statusClass = p.status === 'must' ? 'moss' : p.status === 'optional' ? 'amber' : 'danger';
+        return `<details class="place-card" data-status="${p.status}"><summary><span class="chip ${statusClass}">${statusLabel}</span><div class="place-title"><h3>${p.name}</h3></div><p class="place-brief">${p.brief}</p><div class="place-chips"><span class="chip">${p.category}</span>${p.rating?`<span class="chip">★ ${p.rating}</span>`:''}${p.drive?`<span class="chip">${p.drive}</span>`:''}</div></summary><div class="place-body"><div class="fact-grid"><div class="fact"><span>Time needed</span><strong>${p.duration}</strong></div><div class="fact"><span>Cost</span><strong>${p.cost}</strong></div><div class="fact"><span>Hours</span><strong>${p.hours}</strong></div><div class="fact"><span>Research verdict</span><strong>${p.verdict}</strong></div></div><div class="review-note"><div><b>Love</b><span>${p.love}</span></div><div><b>Watch</b><span>${p.dislike}</span></div><div><b>Rain</b><span>${p.rain}</span></div></div><div class="place-links"><a class="link-button" href="${p.map}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-map"/></svg>Google Maps</a>${p.source?`<a class="link-button" href="${p.source}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg>Primary source</a>`:''}${p.social?`<a class="link-button" href="${p.social}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg>Recent social evidence</a>`:''}</div></div></details>`;
+      }).join('');
+      applyPlaceFilter();
+    }
+
+    function applyPlaceFilter() {
+      $$('.place-card').forEach(card => card.hidden = state.filter !== 'all' && card.dataset.status !== state.filter);
+    }
+
+    function renderChecklist() {
+      const saved = JSON.parse(localStorage.getItem('tripChecklist') || '{}');
+      $('#checklist').innerHTML = checklistItems.map(([id,title,note]) => `<label class="check-item"><input type="checkbox" data-check="${id}" ${saved[id]?'checked':''}/><span><strong>${title}</strong><span>${note}</span></span></label>`).join('');
+      $$('#checklist input').forEach(input => input.addEventListener('change', () => {
+        const current = JSON.parse(localStorage.getItem('tripChecklist') || '{}'); current[input.dataset.check] = input.checked; localStorage.setItem('tripChecklist', JSON.stringify(current)); updateProgress();
+      }));
+      updateProgress();
+    }
+
+    function updateProgress() {
+      const checked = $$('#checklist input:checked').length;
+      const total = checklistItems.length;
+      $('#progressFill').style.width = `${checked/total*100}%`;
+      $('#progressLabel').textContent = `${checked} / ${total} ready`;
+    }
+
+    function renderSources() {
+      $('#sourceList').innerHTML = sources.map(([title,desc,url]) => `<a class="source-link" href="${url}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg><span><strong>${title}</strong><span>${desc}</span></span></a>`).join('');
+      const domains = new Set(sources.map(([, , url]) => { try { return new URL(url).hostname.replace(/^www\./,''); } catch { return url; } }));
+      $('#referenceCount').textContent = sources.length;
+      $('#domainCount').textContent = domains.size;
+      $('#strongSourceList').innerHTML = strongSources.map(([title,desc,url,type]) => `<a class="strong-source" href="${url}" target="_blank" rel="noopener"><span class="chip moss">${type}</span><b>${title}</b><span>${desc}</span></a>`).join('');
+    }
+
+    function routeSets() {
+      const day1 = state.roadStop === 'jawhar' ? ['surat','navsari','valsad','dharampur','jawharpoint','mokhada','villa'] : ['surat','navsari','valsad','dharampur','jawhar','mokhada','villa'];
+      const fri=parseClock(state.friStart,450);
+      let day2;
+      if (state.mode === 'explore') {
+        day2 = fri > 510 ? ['villa','sula','villa'] : ['villa','sula','york','villa'];
+      } else if (state.grover) {
+        if (fri > 510) day2=['villa','grover','villa'];
+        else {
+          const available=565-(fri+45);
+          day2 = state.mode==='balanced' && available>=65 ? ['villa','camel','ghatandevi','grover','villa'] : state.mode==='balanced' && available>=35 ? ['villa','camel','grover','villa'] : ['villa','grover','villa'];
+        }
+      } else if (state.mode==='relaxed') {
+        day2 = state.localBite ? ['villa','newbombay','vallonne','villa'] : ['villa','vallonne','villa'];
+      } else {
+        if (fri>510) day2 = state.localBite && fri<=540 ? ['villa','newbombay','vallonne','villa'] : ['villa','vallonne','villa'];
+        else {
+          const available=610-(fri+60);
+          if (state.localBite) day2 = available>=100 ? ['villa','camel','newbombay','vallonne','villa'] : available>=55 ? ['villa','newbombay','vallonne','villa'] : ['villa','vallonne','villa'];
+          else day2 = available>=90 ? ['villa','camel','ghatandevi','vallonne','villa'] : available>=45 ? ['villa','camel','vallonne','villa'] : ['villa','vallonne','villa'];
+        }
+      }
+      const day3 = state.ashoka ? ['villa','ashoka','villa','mokhada','jawhar','dharampur','valsad','navsari','surat'] : ['villa','mokhada','jawhar','dharampur','valsad','navsari','surat'];
+      return {1:day1,2:day2,3:day3};
+    }
+
+    function renderMap() {
+      $$('.map-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mapDay === state.mapDay)));
+      const routes = routeSets();
+      const routeKeys = state.mapDay === 'all' ? ['1','2','3'] : [state.mapDay];
+      const unique = [...new Set(routeKeys.flatMap(k => routes[k]))];
+      const pts = unique.map(k => points[k]).filter(Boolean);
+      let minLat = Math.min(...pts.map(p=>p.lat)), maxLat = Math.max(...pts.map(p=>p.lat)), minLng = Math.min(...pts.map(p=>p.lng)), maxLng = Math.max(...pts.map(p=>p.lng));
+      const padLat = Math.max((maxLat-minLat)*.15, .035), padLng = Math.max((maxLng-minLng)*.12, .035);
+      minLat -= padLat; maxLat += padLat; minLng -= padLng; maxLng += padLng;
+      const W=1000,H=560, P=60;
+      const project = p => ({x:P+(p.lng-minLng)/(maxLng-minLng)*(W-2*P), y:H-P-(p.lat-minLat)/(maxLat-minLat)*(H-2*P)});
+      let svg = '';
+      for (let i=1;i<7;i++){ const x=i*W/7; svg += `<line class="map-grid" x1="${x}" y1="0" x2="${x}" y2="${H}"/>`; }
+      for (let i=1;i<5;i++){ const y=i*H/5; svg += `<line class="map-grid" x1="0" y1="${y}" x2="${W}" y2="${y}"/>`; }
+      svg += `<path class="map-contour" d="M40 430 C170 360 230 470 370 390 S610 280 760 345 S900 260 980 210"/><path class="map-contour" d="M20 470 C150 390 250 510 420 425 S700 320 980 280"/><path class="map-contour" d="M90 380 C220 305 300 410 430 340 S680 235 900 300"/>`;
+      routeKeys.forEach(k => {
+        const d = routes[k].map(key=>project(points[key])).map((p,i)=>`${i?'L':'M'}${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(' ');
+        svg += `<path class="route-line day${k}" d="${d}"/>`;
+        routes[k].slice(1,-1).forEach(key=>{ if (['navsari','dharampur','jawhar','mokhada'].includes(key)){ const p=project(points[key]); svg += `<circle class="route-node" cx="${p.x}" cy="${p.y}" r="5"><title>${points[key].name}</title></circle>`; }});
+      });
+      const itineraryMarkers = [];
+      routeKeys.forEach(k => routes[k].forEach(key => { if (!['navsari','dharampur','jawhar','mokhada'].includes(key) && !itineraryMarkers.includes(key)) itineraryMarkers.push(key); }));
+      itineraryMarkers.forEach((key,index)=>{
+        const p=project(points[key]); const point=points[key]; const r=point.anchor?19:16;
+        svg += `<g class="map-marker" tabindex="0" role="button" aria-label="${point.name}" data-point="${key}" transform="translate(${p.x},${p.y})">${point.anchor?`<circle class="halo" r="28"/>`:''}<circle class="hit" r="28"/><circle class="main" r="${r}"/><text y="1">${index+1}</text><text class="label" x="${r+8}" y="4">${point.name}</text></g>`;
+      });
+      $('#routeMap').innerHTML = `<title id="mapTitle">Schematic trip map</title><desc id="mapDesc">Coordinate-based context only, not road navigation.</desc>${svg}`;
+      $$('.map-marker').forEach(m => {
+        m.addEventListener('click',()=>selectMapPoint(m.dataset.point));
+        m.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();selectMapPoint(m.dataset.point);} });
+      });
+      const first = itineraryMarkers.includes('villa') ? 'villa' : itineraryMarkers[0];
+      selectMapPoint(first, false);
+    }
+
+    function selectMapPoint(key, scroll=false) {
+      const p = points[key]; if (!p) return;
+      $('#mapDetail').innerHTML = `<div class="map-detail-head"><div><strong>${p.name}</strong><p>${p.lat.toFixed(5)}, ${p.lng.toFixed(5)} · ${p.note}</p></div><span class="chip ${p.anchor?'moss':''}">${p.anchor?'Villa anchor':'Map stop'}</span></div><div class="event-actions">${p.map?`<a class="link-button" href="${p.map}" target="_blank" rel="noopener"><svg class="icon"><use href="#i-external"/></svg>Open in Google Maps</a>`:''}${p.event?`<button type="button" class="text-button" id="jumpEvent"><svg class="icon"><use href="#i-list"/></svg>Find in itinerary</button>`:''}</div>`;
+      const jump = $('#jumpEvent');
+      if (jump) jump.addEventListener('click',()=>{
+        const event = document.getElementById(`event-${p.event}`);
+        if (event) event.scrollIntoView({behavior:'smooth',block:'center'}); else showToast('This stop is not in the currently selected day or mode.');
+      });
+      $$('.map-marker').forEach(m=>{ const selected=m.dataset.point===key; m.classList.toggle('selected',selected); m.style.opacity=selected?'1':'.82'; });
+      if (scroll) document.querySelector('#map').scrollIntoView({behavior:'smooth'});
+    }
+
+    function showToast(message) {
+      const toast=$('#toast'); toast.textContent=message; toast.classList.add('show'); clearTimeout(showToast.t); showToast.t=setTimeout(()=>toast.classList.remove('show'),2800);
+    }
+
+    function syncControls() {
+      $$('.segmented button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===state.mode)));
+      $$('.day-tabs button').forEach(b=>{ const selected=Number(b.dataset.day)===state.day; b.setAttribute('aria-selected',String(selected)); b.tabIndex=selected?0:-1; });
+      $('#timelinePanel').setAttribute('aria-labelledby',`dayTab${state.day}`);
+      $('#groverToggle').checked=state.grover;
+      $('#baithakToggle').checked=state.baithak;
+      $('#ashokaToggle').checked=state.ashoka;
+      $('#localBiteToggle').checked=state.localBite;
+      $('#thuDeparture').value=state.thuDeparture;
+      $('#friStart').value=state.friStart;
+      $('#satDeparture').value=state.satDeparture;
+      $('#roadStopSelect').value=state.roadStop;
+      const explore=state.mode==='explore';
+      $('#groverToggle').disabled=explore;
+      $('#baithakToggle').disabled=explore;
+      $('#localBiteToggle').disabled=explore || state.grover;
+    }
+
+    function renderTimeStatus() {
+      const el=$('#timeStatus'); if(!el) return;
+      const dep=parseClock(state.thuDeparture,300), extra=state.roadStop==='jawhar'?35:state.roadStop==='slowbreakfast'?25:0;
+      const arrA=dep+330+extra, arrB=dep+365+extra;
+      const fri=parseClock(state.friStart,450), sat=parseClock(state.satDeparture,660);
+      const warnings=[];
+      if (dep>=450) warnings.push('Thursday becomes a late villa arrival.');
+      if (state.mode==='balanced' && !state.grover && fri>510) warnings.push('Friday will use the later Vallonné pattern; confirm a 14:00 slot.');
+      if (state.grover && fri>510) warnings.push('Friday switches to Grover’s 14:30 pattern; confirm that slot.');
+      if (state.mode==='explore' && fri>510) warnings.push('York is dropped automatically to protect the return.');
+      if (state.localBite && (state.grover || state.mode==='explore')) warnings.push('The Igatpuri local-bite switch is paused in this winery mode.');
+      const cls=warnings.length>1?'danger':warnings.length?'warn':'';
+      el.className=`clock-status ${cls}`;
+      const customCount = Object.keys(state.durationDeltas).filter(id => durationDelta(id) !== 0).length;
+      el.innerHTML=`<strong>${clock12(dep)} Surat → ETA villa area ${clockRange(arrA,arrB)}</strong><span>Friday starts ${clock12(fri)} · Saturday leaves ${clock12(sat)} (ETA Surat ${clockRange(sat+375,sat+450)}). ${customCount?`${customCount} stop ${customCount===1?'duration is':'durations are'} in your control. `:''}${warnings.length?warnings.join(' '):'Current choices preserve the relaxed buffers.'}</span>`;
+    }
+
+    function refresh() {
+      syncControls(); renderMetrics(); renderTimeline(); renderMap();
+    }
+
+    function setTheme(theme) {
+      document.documentElement.dataset.theme=theme;
+      localStorage.setItem('tripTheme',theme);
+      const dark=theme==='dark';
+      $('.theme-sun').hidden=dark; $('.theme-moon').hidden=!dark;
+      $('#themeToggle').setAttribute('aria-label',dark?'Switch to light theme':'Switch to dark theme');
+      document.querySelector('meta[name="theme-color"]').setAttribute('content',dark?'#121a17':'#f2efe5');
+      renderMap();
+    }
+
+    $$('.segmented button').forEach(btn=>btn.addEventListener('click',()=>{
+      state.mode=btn.dataset.mode; localStorage.setItem('tripMode',state.mode);
+      if(state.mode==='explore' && (state.grover||state.baithak||state.localBite)){ showToast('Explore mode uses the Nashik cluster; near-Igatpuri switches are paused.'); }
+      refresh();
+    }));
+    $$('.day-tabs button').forEach(btn=>btn.addEventListener('click',()=>{ state.day=Number(btn.dataset.day); localStorage.setItem('tripDay',state.day); renderTimeline(); syncControls(); }));
+    $('.day-tabs').addEventListener('keydown',e=>{
+      const tabs=$$('.day-tabs button'); const current=tabs.indexOf(document.activeElement); if(current<0) return;
+      let next=current; if(e.key==='ArrowRight') next=(current+1)%tabs.length; else if(e.key==='ArrowLeft') next=(current-1+tabs.length)%tabs.length; else if(e.key==='Home') next=0; else if(e.key==='End') next=tabs.length-1; else return;
+      e.preventDefault(); tabs[next].click(); tabs[next].focus();
+    });
+    $$('.map-switch button').forEach(btn=>btn.addEventListener('click',()=>{ state.mapDay=btn.dataset.mapDay; localStorage.setItem('tripMapDay',state.mapDay); renderMap(); }));
+    $$('.filter-group button').forEach(btn=>btn.addEventListener('click',()=>{ state.filter=btn.dataset.filter; $$('.filter-group button').forEach(b=>b.setAttribute('aria-pressed',String(b===btn))); applyPlaceFilter(); }));
+    $('#groverToggle').addEventListener('change',e=>{ state.grover=e.target.checked; localStorage.setItem('tripGrover',state.grover); refresh(); showToast(state.grover?'Friday switched to Grover Zampa; local-bite timing is paused.':'Friday switched back to Vallonné.'); });
+    $('#baithakToggle').addEventListener('change',e=>{ state.baithak=e.target.checked; localStorage.setItem('tripBaithak',state.baithak); renderTimeline(); renderMap(); });
+    $('#ashokaToggle').addEventListener('change',e=>{ state.ashoka=e.target.checked; localStorage.setItem('tripAshoka',state.ashoka); refresh(); if(state.ashoka) showToast('Ashoka remains conditional; your selected Saturday departure stays fixed.'); });
+    $('#localBiteToggle').addEventListener('change',e=>{ state.localBite=e.target.checked; localStorage.setItem('tripLocalBite',state.localBite); refresh(); showToast(state.localBite?'New Bombay Hotel added by replacing flexible Friday sightseeing.':'Local-food sidecar removed.'); });
+    [['thuDeparture','thuDeparture','tripThuDeparture'],['friStart','friStart','tripFriStart'],['satDeparture','satDeparture','tripSatDeparture']].forEach(([id,key,store])=>{
+      $('#'+id).addEventListener('change',e=>{ state[key]=e.target.value; localStorage.setItem(store,state[key]); refresh(); });
+      $('#'+id).addEventListener('input',e=>{ state[key]=e.target.value; renderTimeStatus(); });
+    });
+    $('#roadStopSelect').addEventListener('change',e=>{ state.roadStop=e.target.value; localStorage.setItem('tripRoadStop',state.roadStop); refresh(); showToast(state.roadStop==='jawhar'?'Jawhar scenic pause added to Thursday.':state.roadStop==='slowbreakfast'?'Thursday breakfast expanded by 25 minutes.':'Thursday set to direct after breakfast.'); });
+    $('#resetTimes').addEventListener('click',()=>{
+      Object.assign(state,{thuDeparture:'05:00',friStart:'07:30',satDeparture:'11:00'});
+      localStorage.setItem('tripThuDeparture',state.thuDeparture); localStorage.setItem('tripFriStart',state.friStart); localStorage.setItem('tripSatDeparture',state.satDeparture);
+      refresh(); showToast('Clock reset only: 5:00 AM Thursday, 7:30 AM Friday, 11:00 AM Saturday. Your stop choices are unchanged.');
+    });
+    $('#resetPlan').addEventListener('click',()=>{
+      Object.assign(state,{mode:'balanced',day:1,mapDay:'all',grover:false,baithak:false,ashoka:false,localBite:false,thuDeparture:'05:00',friStart:'07:30',satDeparture:'11:00',roadStop:'none',durationDeltas:{}});
+      localStorage.setItem('tripMode',state.mode); localStorage.setItem('tripDay',state.day); localStorage.setItem('tripMapDay',state.mapDay);
+      localStorage.setItem('tripGrover','false'); localStorage.setItem('tripBaithak','false'); localStorage.setItem('tripAshoka','false'); localStorage.setItem('tripLocalBite','false');
+      localStorage.setItem('tripThuDeparture',state.thuDeparture); localStorage.setItem('tripFriStart',state.friStart); localStorage.setItem('tripSatDeparture',state.satDeparture); localStorage.setItem('tripRoadStop',state.roadStop);
+      localStorage.removeItem('tripDurationDeltas');
+      refresh(); showToast('Recommended plan restored. Checklist progress and theme were kept.');
+    });
+    $('#themeToggle').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));
+
+    const navObserver = new IntersectionObserver(entries=>{
+      entries.forEach(entry=>{ if(entry.isIntersecting){ const id=entry.target.id; $$('.mobile-nav a').forEach(a=>{ const active=a.dataset.nav===id || (id==='food'&&a.dataset.nav==='places') || (id==='sources'&&a.dataset.nav==='prep'); a.classList.toggle('active',active); if(active) a.setAttribute('aria-current','location'); else a.removeAttribute('aria-current'); }); }});
+    },{rootMargin:'-35% 0px -55% 0px'});
+    ['overview','plan','map','places','food','prep','sources'].forEach(id=>{const el=document.getElementById(id);if(el)navObserver.observe(el);});
+
+    renderPlaces(); renderChecklist(); renderSources();
+    const savedTheme=localStorage.getItem('tripTheme') || (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    setTheme(savedTheme); refresh();
+  </script>
+</body>
+</html>
